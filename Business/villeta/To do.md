@@ -1,0 +1,14 @@
+- [ ] add booking to Zimmer and weekend
+- [ ] create a facebook page and connect it to the website footer
+- [ ] cancel the other facebook page
+- [ ] change the headers so it fits seo better
+- [ ] add google reviews to website
+- [ ] change the mail text so its clear that the mail comes from the villetta
+- [ ] finish the whole cardcom fucking thing
+- [ ] google analitics
+- [ ] should we add a discount coupon for costumers
+- [ ] add sharon to the homepage
+- [ ] personal data page sent in email after reservation 
+- [ ] שלב ביניים בין הזמנה לא אי הזמנה
+- [ ] whatsapp automation for sending contact us
+- [ ] change Instagram profile pic to logo

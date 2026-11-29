@@ -1,0 +1,21 @@
+/* Left-to-right code blocks inside right-to-left (Hebrew) notes */
+
+/* The RTL Support plugin forces RTL on div, li and p, which flips fenced
+   code blocks: indentation and the ┐│┘ brackets jump to the right edge.
+   Keep every fenced code block left to right, in all views.
+   A Hebrew comment inside a block still reads right to left within its run. */
+
+/* Reading view (and PDF export) */
+.markdown-rendered pre,
+.markdown-rendered pre > code {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+
+/* Live preview and source mode: each line of a fenced block */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}

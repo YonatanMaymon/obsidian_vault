@@ -1,0 +1,2 @@
+only arrays of the same shape are compatible, if two arrays have different shapes for each dimension of difference if one of them has the size of one in that dimension it will be resized locally to be compatible.
+if for a given dimension both arrays have different sizes that are both bigger then one, they are incompatible

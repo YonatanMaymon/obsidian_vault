@@ -1,0 +1,13 @@
+/* Headings in right-to-left (Hebrew) notes, set RTL with the RTL Support plugin */
+
+/* The plugin forces RTL only on div, li and p, so headings keep Obsidian's
+   per-block dir="auto": a heading that starts with an English word becomes
+   left to right and sticks to the left edge.
+   Keep every heading on the right edge, but let its text order follow its
+   first letter, so "D Flip-Flop (edge-triggered)" keeps its brackets in place. */
+.is-rtl :is(h1, h2, h3, h4, h5, h6),
+.is-rtl .cm-line.HyperMD-header,
+.is-rtl .inline-title {
+  unicode-bidi: plaintext !important;
+  text-align: right !important;
+}

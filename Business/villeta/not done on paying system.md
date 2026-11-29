@@ -1,0 +1,3 @@
+- **Israeli tax invoice/receipt.** Not built. Cardcom can issue it automatically, but I haven't wired that. Tell me how you issue invoices today.
+- **Cancellation policy text.** It's a bracketed placeholder in `src/data/content.ts` (Hebrew) and `src/data/en/content.ts` (English). Replace it before you turn payment on.
+- **Cloudflare account.** `wrangler.toml` has placeholders for the database id, domain and apartment id.

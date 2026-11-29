@@ -1,0 +1,13 @@
+/* Narrow table columns: less padding, no minimum cell width */
+.markdown-rendered table th,
+.markdown-rendered table td,
+.markdown-source-view.mod-cm6 .cm-table-widget th,
+.markdown-source-view.mod-cm6 .cm-table-widget td {
+  padding: 2px 6px;
+  min-width: 0;
+}
+
+.markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper {
+  padding: 2px 6px;
+  min-width: 2ch;
+}

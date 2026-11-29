@@ -1,0 +1,1 @@
+A number of elements in a specific order, typically all of the same type. Elements are accessed using an integer index to specify which element is required. Typical implementations allocate contiguous memory words for the elements of arrays. Arrays may be fixed-length or resizable.

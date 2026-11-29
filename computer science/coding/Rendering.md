@@ -1,0 +1,3 @@
+Rendering is the process of taking three-dimensional (3D) data and using it to generate a two-dimensional (2D) image for a screen.
+
+Real-time rendering uses high-performance [[Rasterization]] algorithms that process a list of shapes and determine which [pixels](https://en.wikipedia.org/wiki/Pixel "Pixel") are covered by each shape. When more realism is required slower pixel-by-pixel algorithms such as [[Ray tracing]] are used instead.  Both rasterization and ray tracing can be sped up ("accelerated") by a specially designed microprocessor called [[GPU]].

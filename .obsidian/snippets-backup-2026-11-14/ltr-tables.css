@@ -1,0 +1,16 @@
+/* Left-to-right tables inside right-to-left (Hebrew) notes */
+
+/* A table whose first header cell starts with <span class="ltr-table"></span>
+   (truth tables and other tables written left to right in the source)
+   keeps its columns in left-to-right order, in reading view and live preview. */
+.markdown-rendered table:has(.ltr-table),
+.markdown-source-view.mod-cm6 .cm-table-widget table:has(.ltr-table) {
+  direction: ltr !important;
+}
+
+/* Each cell still takes its own direction from its text,
+   so a Hebrew remark inside such a table reads correctly. */
+.markdown-rendered table:has(.ltr-table) :is(th, td),
+.markdown-source-view.mod-cm6 .cm-table-widget table:has(.ltr-table) :is(th, td) {
+  unicode-bidi: plaintext;
+}

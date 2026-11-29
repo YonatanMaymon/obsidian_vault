@@ -1,0 +1,13 @@
+{
+  "metadataKeyword": "abbr",
+  "detectCJK": false,
+  "detectAffixes": false,
+  "affixes": "",
+  "markInSourceMode": true,
+  "globalAbbreviations": [],
+  "useMarkdownExtraSyntax": false,
+  "useExtraDefinitionDecorator": false,
+  "extraDefinitionDecoratorOpacity": 20,
+  "extraDefinitionDecoratorContent": "→ ${abbr}",
+  "globalFile": "global abbreviations.md"
+}

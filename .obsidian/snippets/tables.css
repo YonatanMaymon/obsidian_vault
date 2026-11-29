@@ -1,0 +1,33 @@
+/* Table look, in reading view and live preview.
+   (Left-to-right tables in Hebrew notes live in hebrew-rtl.css.) */
+
+
+/* ===== Compact columns =====
+   Less padding, no minimum cell width. */
+.markdown-rendered table th,
+.markdown-rendered table td,
+.markdown-source-view.mod-cm6 .cm-table-widget th,
+.markdown-source-view.mod-cm6 .cm-table-widget td {
+  padding: 2px 6px;
+  min-width: 0;
+}
+
+.markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper {
+  padding: 2px 6px;
+  min-width: 2ch;
+}
+
+
+/* ===== Centered cells ===== */
+.markdown-rendered table th,
+.markdown-rendered table td,
+.markdown-source-view.mod-cm6 .cm-table-widget th,
+.markdown-source-view.mod-cm6 .cm-table-widget td {
+  text-align: center !important;
+}
+
+/* Keep cells that hold math centered too */
+.markdown-rendered table td mjx-container,
+.markdown-source-view.mod-cm6 .cm-table-widget td mjx-container {
+  margin: 0 auto;
+}

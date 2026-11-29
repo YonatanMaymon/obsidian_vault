@@ -1,0 +1,6 @@
+- [[Dictionary]]
+- [[List]]
+- [[Stack]]
+- [[Queue]]
+- [[Priority queue]]
+- [[Tree]]

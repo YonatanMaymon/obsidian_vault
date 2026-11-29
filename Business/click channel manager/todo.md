@@ -1,0 +1,6 @@
+- [ ] להבין בדיוק מה next js עושה
+- [ ] what is zod
+- [ ] read about better auth
+- [ ] buy domain kalazimmer.com in cloudflare
+- [ ] change the sms name to kalazimmer
+- [ ] change the report name so it fits and also obsidian naming

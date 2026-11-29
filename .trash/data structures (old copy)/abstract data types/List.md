@@ -1,0 +1,2 @@
+An [[Abstract data types (ADT)]] implemented with [[Linked List]].
+A **list** or **sequence** is a [collection](https://en.wikipedia.org/wiki/Collection_\(abstract_data_type\) "Collection (abstract data type)") of items that are finite in number and in a particular order.

@@ -1,0 +1,71 @@
+/* PDF export for notes with "cssclasses: uni" */
+@media print {
+
+    /* headers aligned to the right */
+    .uni h1,
+    .uni h2,
+    .uni h3,
+    .uni h4,
+    .uni h5,
+    .uni h6 {
+        direction: rtl !important;
+        text-align: right !important;
+    }
+
+    /* code stays left to right inside Hebrew text */
+    .uni code,
+    .uni pre {
+        text-align: left !important;
+        unicode-bidi: isolate;
+    }
+
+    /* ===== Font size ===== */
+    /* body text is 16px in any note, whatever the export dialog says;
+       headings scale from it */
+    body {
+        --font-text-size: 16px !important;
+    }
+
+    .markdown-rendered {
+        font-size: 16px !important;
+    }
+
+    /* ===== Page breaks ===== */
+    /* every ___ / --- / *** starts a new page, in any note (no cssclass needed) */
+    .el-hr,
+    hr {
+        break-after: page;
+        page-break-after: always;
+    }
+
+    hr {
+        visibility: hidden;
+        margin: 0;
+    }
+
+    /* ===== Long block formulas =====
+       On screen a too-wide $$...$$ block scrolls sideways; on paper the
+       scroll box just clips it. Let it wrap onto the next line instead,
+       breaking only between top-level pieces (t_{pd}, =, +, a fraction...),
+       never inside a fraction, subscript or an align table. */
+    .math-block,
+    mjx-container[display="true"] {
+        overflow: visible !important;
+        margin-left: 0 !important;
+        max-width: 100% !important;
+    }
+
+    mjx-container[display="true"] > mjx-math {
+        white-space: normal !important;
+        max-width: 100%;
+    }
+
+    mjx-container[display="true"] > mjx-math * {
+        white-space: nowrap !important;
+    }
+
+    /* don't print the properties block */
+    .uni .metadata-container {
+        display: none !important;
+    }
+}

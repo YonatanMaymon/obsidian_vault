@@ -1,0 +1,31 @@
+/* Math inside right-to-left (Hebrew) lines */
+
+/* Rendered formulas, in every view (reading, live preview, inline and block):
+   MathJax lays a formula out as a row of separate boxes, and inside a Hebrew
+   line that row gets ordered right to left (reversed formula, mirrored brackets).
+   Force the formula to be one left-to-right unit. */
+.math,
+mjx-container,
+mjx-container mjx-math {
+    direction: ltr !important;
+    unicode-bidi: isolate !important;
+}
+
+/* Never split an inline formula across two lines: if it doesn't fit,
+   the whole formula moves down to the next line. */
+mjx-container:not([display="true"]) {
+    display: inline-block !important;
+    white-space: nowrap !important;
+}
+mjx-container:not([display="true"]) mjx-break {
+    white-space: nowrap !important;
+}
+
+/* LaTeX source while editing a formula: keep the whole $...$ run,
+   delimiters included, left to right. "embed" rather than "isolate",
+   so the separate pieces the editor splits a formula into stay in order. */
+.markdown-source-view .cm-math,
+.markdown-source-view .cm-formatting-math {
+    direction: ltr;
+    unicode-bidi: embed;
+}

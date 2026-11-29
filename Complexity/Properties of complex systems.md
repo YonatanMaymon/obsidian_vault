@@ -1,0 +1,4 @@
+- the components of the system are simple relative to the whole
+- the interactions of components are **nonlinear**, meaning, you can not devise the properties of the system by inspecting the properties of its part. (the whole is more then the sum of its parts)
+- decentralization- no central control
+- the system has emergent behaviors- properties of the system that emerge only when a big amount of agents are at play

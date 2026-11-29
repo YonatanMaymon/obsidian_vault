@@ -1,0 +1,2 @@
+When planning a long term goal we as humans are susceptible to forecast the price and time required to accomplish it in the most optimistic way. We plan as if there will be no un planed extra cost, work, regulations, etc., this phenomenon is coined as **planning fallacy**.
+The solution for resolving planning fallacy is called **reference class forecasting**, in it we adjust our forecast based of our knowledge (called *inside view*), with the statistical mean of the actual costs of other similar projects (called *outside view*)

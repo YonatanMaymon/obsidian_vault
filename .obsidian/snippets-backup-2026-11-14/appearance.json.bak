@@ -1,0 +1,23 @@
+{
+  "baseFontSize": 23,
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "hebrew_uni_pdf_fromatting",
+    "extended-colorschemes-anu",
+    "more_css_classes",
+    "latex_style",
+    "compact-tables",
+    "uni-pdf",
+    "center-tables",
+    "rtl-inline-math",
+    "ltr-tables",
+    "rtl-headings",
+    "wider-line-length",
+    "excalidraw-full-width",
+    "ltr-code-blocks"
+  ],
+  "cssTheme": "AnuPpuccin",
+  "theme": "system",
+  "accentColor": "",
+  "showRibbon": true
+}

@@ -1,0 +1,5 @@
+/*this forces the block latex to align to the left*/
+mjx-container[display="true"] {
+    text-align: left !important;
+    margin-left: 20px !important;
+}

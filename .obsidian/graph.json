@@ -1,0 +1,86 @@
+{
+  "collapse-filter": false,
+  "search": "-path:copilot -path:Assets",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:\"computer science/CLRS\"",
+      "color": {
+        "a": 1,
+        "rgb": 16747586
+      }
+    },
+    {
+      "query": "path:\"computer science/Math\"",
+      "color": {
+        "a": 1,
+        "rgb": 11894492
+      }
+    },
+    {
+      "query": "path:\"computer science/coding\"",
+      "color": {
+        "a": 1,
+        "rgb": 3065014
+      }
+    },
+    {
+      "query": "path:\"computer science/computer structure\"",
+      "color": {
+        "a": 1,
+        "rgb": 16740277
+      }
+    },
+    {
+      "query": "path:\"computer science\"",
+      "color": {
+        "a": 1,
+        "rgb": 9427855
+      }
+    },
+    {
+      "query": "path:History",
+      "color": {
+        "a": 1,
+        "rgb": 9229806
+      }
+    },
+    {
+      "query": "path:Complexity",
+      "color": {
+        "a": 1,
+        "rgb": 15262858
+      }
+    },
+    {
+      "query": "path:University",
+      "color": {
+        "a": 1,
+        "rgb": 7044056
+      }
+    },
+    {
+      "query": "path:Business",
+      "color": {
+        "a": 1,
+        "rgb": 14727290
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 9.87654320987654,
+  "linkStrength": 0.403609756097561,
+  "linkDistance": 340,
+  "scale": 0.4112593773514241,
+  "close": false
+}

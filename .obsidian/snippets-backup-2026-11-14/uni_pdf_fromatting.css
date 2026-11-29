@@ -1,0 +1,42 @@
+@media print {
+
+    /* Target the specific class "rtl" */
+    .rtl h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        direction: rtl !important;
+        text-align: right !important;
+    }
+
+    .rtl code,
+    .rtl pre {
+        text-align: left !important;
+        unicode-bidi: isolate;
+    }
+
+
+
+    /* go a page down at hr (---)*/
+    hr {
+        page-break-after: always;
+    }
+}
+
+.markdown-preview-view.rtl h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+.markdown-preview-view.rtl code,
+.markdown-preview-view.rtl pre {
+    text-align: left !important;
+    unicode-bidi: isolate;
+}

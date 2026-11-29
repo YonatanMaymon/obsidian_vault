@@ -1,0 +1,54 @@
+/* Direction fixes for right-to-left (Hebrew) notes, set RTL with the RTL Support plugin.
+   The plugin forces RTL only on div, li and p; everything else needs help here.
+   (Math direction lives in math.css.) */
+
+
+/* ===== Headings =====
+   Headings keep Obsidian's per-block dir="auto": a heading that starts with an
+   English word becomes left to right and sticks to the left edge.
+   Keep every heading on the right edge, but let its text order follow its
+   first letter, so "D Flip-Flop (edge-triggered)" keeps its brackets in place. */
+.is-rtl :is(h1, h2, h3, h4, h5, h6),
+.is-rtl .cm-line.HyperMD-header,
+.is-rtl .inline-title {
+  unicode-bidi: plaintext !important;
+  text-align: right !important;
+}
+
+
+/* ===== Code blocks =====
+   RTL flips fenced code blocks: indentation and the ┐│┘ brackets jump to the
+   right edge. Keep every fenced code block left to right, in all views.
+   A Hebrew comment inside a block still reads right to left within its run. */
+
+/* Reading view (and PDF export) */
+.markdown-rendered pre,
+.markdown-rendered pre > code {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+
+/* Live preview and source mode: each line of a fenced block */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+
+
+/* ===== Left-to-right tables =====
+   A table whose first header cell starts with <span class="ltr-table"></span>
+   (truth tables and other tables written left to right in the source)
+   keeps its columns in left-to-right order, in reading view and live preview. */
+.markdown-rendered table:has(.ltr-table),
+.markdown-source-view.mod-cm6 .cm-table-widget table:has(.ltr-table) {
+  direction: ltr !important;
+}
+
+/* Each cell still takes its own direction from its text,
+   so a Hebrew remark inside such a table reads correctly. */
+.markdown-rendered table:has(.ltr-table) :is(th, td),
+.markdown-source-view.mod-cm6 .cm-table-widget table:has(.ltr-table) :is(th, td) {
+  unicode-bidi: plaintext;
+}

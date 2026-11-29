@@ -1,0 +1,3 @@
+After making an elementary cellular automata ([GitHub page](https://github.com/YonatanMaymon/elementry_cellular_automata)), I've added an option for asynchronous cell updating, meaning, randomly choosing a cell order to update, each update effecting the update of the next cells in the line.
+it seems that there is a tendency for asynchronous elementary CA rules for class 2 or 1, examples of that can be found at rules 151 and 159, in 151 it can be seen very clearly, asynchronism turned a class 4 rule to a class 2
+in other cases it seems to just "smudge" the existing patterns, for example rules 155, 127

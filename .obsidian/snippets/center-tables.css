@@ -1,0 +1,13 @@
+/* Center the text in all table cells (reading view and live preview) */
+.markdown-rendered table th,
+.markdown-rendered table td,
+.markdown-source-view.mod-cm6 .cm-table-widget th,
+.markdown-source-view.mod-cm6 .cm-table-widget td {
+  text-align: center !important;
+}
+
+/* Keep cells that hold math centered too */
+.markdown-rendered table td mjx-container,
+.markdown-source-view.mod-cm6 .cm-table-widget td mjx-container {
+  margin: 0 auto;
+}

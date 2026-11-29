@@ -1,0 +1,20 @@
+/* Excalidraw embeds: fill the line width instead of the drawing's natural size.
+   A size in the link (![[drawing.excalidraw|600]]) still works as a maximum. */
+
+/* The embed wrappers shrink to the image, so make them full width first */
+.internal-embed:has(.excalidraw-embedded-img),
+.cm-embed-block:has(.excalidraw-embedded-img),
+.excalidraw-svg-center,
+.excalidraw-svg-left,
+.excalidraw-svg-right {
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Then stretch the image itself */
+img.excalidraw-embedded-img,
+.excalidraw-embedded-img,
+.excalidraw-embedded-img svg {
+  width: 100% !important;
+  height: auto !important;
+}

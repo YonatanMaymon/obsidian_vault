@@ -1,0 +1,4 @@
+/* Wider readable line length (default is 700px) */
+body {
+  --file-line-width: 800px;
+}

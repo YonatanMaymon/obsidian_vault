@@ -1,0 +1,33 @@
+/* PDF export for notes with "cssclasses: uni" */
+@media print {
+
+    /* headers aligned to the right */
+    .uni h1,
+    .uni h2,
+    .uni h3,
+    .uni h4,
+    .uni h5,
+    .uni h6 {
+        direction: rtl !important;
+        text-align: right !important;
+    }
+
+    /* code stays left to right inside Hebrew text */
+    .uni code,
+    .uni pre {
+        text-align: left !important;
+        unicode-bidi: isolate;
+    }
+
+    /* every --- starts a new page */
+    .uni hr {
+        break-after: page;
+        page-break-after: always;
+        visibility: hidden;
+    }
+
+    /* don't print the properties block */
+    .uni .metadata-container {
+        display: none !important;
+    }
+}
