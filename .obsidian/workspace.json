@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "University/הסתברות/שיעורים.md",
+                "file": "computer science/Math/הסתברות/הסתברות מותנית ואי-תלות/אי-תלות.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "שיעורים"
+              "title": "אי-תלות"
             }
           },
           {
@@ -199,8 +199,8 @@
             "state": {
               "type": "copilot-relevant-notes-view",
               "state": {},
-              "icon": "files",
-              "title": "Copilot Relevant Notes"
+              "icon": "lucide-ghost",
+              "title": "copilot-relevant-notes-view"
             }
           },
           {
@@ -222,8 +222,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "abbreviations-mark:List abbreviations": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "graph:Open graph view": false,
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
@@ -231,13 +229,28 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "copilot:Open Copilot Agent Chat": false
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "copilot:Open Copilot Agent Chat": false,
+      "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "10e2353e91f46a38",
+  "active": "ccc400da51803666",
   "lastOpenFiles": [
-    "University/הסתברות/temp/אי-תלות.md",
     "University/הסתברות/שיעורים.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות בינומית.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות מולטינומית.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגויות נפוצות.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות גיאומטרית.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות אחידה.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות ברנולי.md",
+    "computer science/Math/הסתברות/משתנים מקריים/הסתברות לקבל ערך בקבוצה.md",
+    "computer science/Math/הסתברות/משתנים מקריים/תומך.md",
+    "computer science/Math/הסתברות/משתנים מקריים/התפלגות.md",
+    "computer science/Math/הסתברות/משתנים מקריים/משתנה מקרי.md",
+    "computer science/Math/הסתברות/התפלגויות נפוצות",
+    "computer science/Math/הסתברות/משתנים מקריים",
+    "copilot/copilot-conversations/agent__move_all_files_from_temp_to_the_apropriate_place_in@20261129_185106.md",
+    "University/הסתברות/temp/אי-תלות.md",
     "University/הסתברות/temp/התפלגות.md",
     "University/הסתברות/temp/תומך.md",
     "University/הסתברות/שיעורים.md.tmp.7912.8c4d5d966b88",
@@ -257,16 +270,6 @@
     "To do.md",
     "computer science/CLRS/algorithms/graph algorithms/shortest paths/שיטת העדכון והאלגוריתם הכללי של SSSP.md",
     "University/algorithms/שיעורים.md",
-    "computer science/CLRS/algorithms/graph algorithms/shortest paths/מסלולים קצרים ביותר.md",
-    "University/הסתברות/temp/משתנה מקרי.md",
-    "copilot/copilot-conversations/agent__תסדר_את_הדף_שיהיה_יותר_קריא,_ותקצר,_תוריד_@20261129_120504.md",
-    "University/הסתברות/temp/הסתברות מותנית.md",
-    "University/הסתברות/temp/מרחבי מכפלה.md",
-    "University/algorithms/homework/מטלה 3.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
-    "computer science/CLRS/algorithms/graph algorithms/graph traversal/DFS/אלגוריתם קוסראג'ו-שריר.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של פרים.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/עצים פורשים מינימליים (MST).md",
     "copilot/copilot-conversations/attachments/copilot-image-f216287bae6d2bffe3f49ac40b296bf9f013613022032b22f68d5679e64b6f02.png",
     "copilot/copilot-conversations/attachments/copilot-image-723a8d168b07fff524f8e2af6e7f2c276dcb29bea932a3fcd0ba1d3ac97606fb.png",
     "Assets/uni/Pasted image 20261125154419.png",
@@ -277,8 +280,6 @@
     "copilot/copilot-conversations/attachments/copilot-image-fde9f4d7ffb05fc125e716afda3453d2904ab1890c13a0e23c5246e5cdea0e05.png",
     "Assets/uni/Pasted image 20261125134504.png",
     "University/מבנה מחשבים/home work/ex 4.md.tmp.34704.fbefc6ef8e0a",
-    "University/מבנה מחשבים/home work/ex 4.md.tmp.34704.25f14789a496",
-    "University/מבנה מחשבים/temp/סוגי Flip-Flops.md.tmp.34704.b7d184d420ec",
     "copilot/copilot-conversations/attachments/copilot-image-df0fac973e7add05a3c7df02bcc24dae508b2c656fd122a3c50528016ef38e85.png",
     "Assets/uni/Pasted image 20261124184842.png",
     "Untitled.canvas"

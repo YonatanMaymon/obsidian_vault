@@ -52,7 +52,6 @@
     "University/מבנה מחשבים/temp/מכונת מצבים סופית (FSM).md": "rtl",
     "University/מבנה מחשבים/home work/ex 3.md": "rtl",
     "University/algorithms/homework/מטלת בית 2.md": "rtl",
-    "University/הסתברות/temp/מרחבי מכפלה.md": "rtl",
     "University/מבוא להנדסת תוכנה/שיעורים.md": "rtl",
     "University/מבוא להנדסת תוכנה/temp/חוזים (Design by Contract).md": "rtl",
     "University/מבוא להנדסת תוכנה/temp/קישור סטטי.md": "rtl",
@@ -62,9 +61,7 @@
     "University/מבנה מחשבים/temp/תבניות אסמבלי נפוצות.md": "rtl",
     "University/מבנה מחשבים/temp/קריאות לפונקציות ב-MIPS.md": "rtl",
     "University/מבנה מחשבים/temp/פקודות MIPS ואסמבלר.md": "rtl",
-    "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl",
-    "University/הסתברות/temp/משתנה מקרי.md": "rtl",
-    "University/הסתברות/temp/התפלגויות נפוצות.md": "rtl"
+    "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,
