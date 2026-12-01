@@ -1,1 +1,0 @@
-aggregates (summarizes) data in an array and return a single value

@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "97b00cb227a683d5",
+            "id": "258bcd471f36a94d",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,20 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "שיעורים"
-            }
-          },
-          {
-            "id": "258bcd471f36a94d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "computer science/CLRS/algorithms/dynamic programming/תכנות דינאמי.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "תכנות דינאמי"
             }
           }
         ]
@@ -218,7 +204,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 744.498291015625
+    "width": 744.498291015625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,45 +221,45 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "b6c7536e6a2e094f",
+  "active": "258bcd471f36a94d",
   "lastOpenFiles": [
-    "copilot/copilot-conversations/agent__מטרת_הקבצים_פה_היא_לזכור_את_מה_שאני_לומד_@20261201_124052.md",
-    "copilot/copilot-conversations/agent__שלום@20261201_123520.md",
-    "copilot/copilot-conversations/agent__תעבור_על_כל_הפתקים_בהרצאה_5,_אני_רוצה_שתקצ@20261201_123431.md",
-    "University/מבוא להנדסת תוכנה/temp/בדיקות תוכנה.md",
+    "computer science/coding/software testing/בדיקות קומבינטוריות (Pairwise).md",
     "University/מבוא להנדסת תוכנה/שיעורים.md",
-    "University/מבוא להנדסת תוכנה/temp/בדיקות מוטציה (Mutation Testing).md",
-    "To do.md",
-    "University/algorithms/homework/מטלה 3.md",
-    "copilot/copilot-conversations/agent__in_latex_how_do_i_say_one_group_is_in@20261130_193626.md",
-    "computer science/CLRS/algorithms/dynamic programming/תכנות דינאמי.md",
-    "University/algorithms/שיעורים.md",
-    "computer science/CLRS/algorithms/dynamic programming/וריאציה של Subset-Sum.md",
-    "copilot/copilot-conversations/agent__עוד_לא_כתבתי_פתרון_פורמאלי_עבור_הסעיפים,_@20261130_185503.md",
+    "computer science/coding/software design/Software design.md",
+    "computer science/coding/Coding.md",
+    "computer science/coding/software testing/בדיקות תוכנה.md",
+    "computer science/coding/software testing/בדיקות מוטציה (Mutation Testing).md",
+    "computer science/coding/object oriented programming/אי-שינוי (Immutability).md",
+    "computer science/coding/object oriented programming/Object oriented programming.md",
+    "computer science/coding/java/Java.md",
+    "computer science/coding/Git.md",
+    "computer science/coding/software testing/בדיקות מטמורפיות.md",
+    "computer science/coding/software testing/חלוקה למחלקות שקילות וערכי גבול.md",
+    "computer science/coding/software testing/כיסוי קוד (Code Coverage).md",
+    "computer science/coding/software testing/רמות בדיקה.md",
+    "computer science/coding/software testing/אימות ותיקוף.md",
+    "computer science/coding/software design/תבנית Factory.md",
+    "computer science/coding/software design/עקרון ההחלפה וחוזים בירושה.md",
+    "computer science/coding/software design/חוזים (Design by Contract).md",
+    "computer science/coding/object oriented programming/המרת טיפוסים (Casting).md",
+    "computer science/coding/object oriented programming/קישור סטטי.md",
+    "computer science/coding/object oriented programming/פולימורפיזם.md",
+    "computer science/coding/object oriented programming/מחלקות מופשטות (Abstract Classes).md",
+    "computer science/coding/object oriented programming/ירושה (Inheritance).md",
+    "computer science/coding/object oriented programming/ממשקים (Interfaces).md",
+    "computer science/coding/object oriented programming/העמסה (Overloading).md",
+    "computer science/coding/object oriented programming/מתודות סטטיות ומתודות מופע.md",
+    "computer science/coding/software testing",
+    "computer science/coding/software design",
+    "computer science/coding/object oriented programming",
+    "computer science/coding/java",
     "copilot/copilot-conversations/attachments/copilot-image-267010df410aad7fddd27148388f5aca6fad1c997fa54f80073e37f918423840.png",
-    "copilot/copilot-conversations/agent__how_do_i_do_the_latex_of_a_function_with@20261130_184320.md",
-    "University/algorithms/homework/מטלת בית 2.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של פרים.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/עצים פורשים מינימליים (MST).md",
-    "Math/הסתברות/הסתברות.md",
-    "Math/הסתברות/קומבינטוריקה/מקדמים בינומיים ומולטינומיים/משולש פסקל.md",
-    "Math/הסתברות/קומבינטוריקה/מקדמים בינומיים ומולטינומיים/המקדם הבינומי.md",
-    "Math/הסתברות/קומבינטוריקה/בחירת k איברים מתוך n.md",
-    "Math/הסתברות/קומבינטוריקה/קומבינטוריקה.md",
-    "Math/הסתברות/הסתברות מותנית ואי-תלות/אי-תלות.md",
-    "computer science/CLRS/algorithms/graph algorithms/shortest paths/האלגוריתם של בלמן-פורד.md",
-    "University/מבוא להנדסת תוכנה/temp/כיסוי קוד (Code Coverage).md",
     "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md.tmp.23132.476de7234fe0",
     "Math/הסתברות/הסתברות.md.tmp.23132.280b6dc7848d",
     "Math/הסתברות/קומבינטוריקה/פרמוטציות",
     "Math/הסתברות/קומבינטוריקה/מקדמים בינומיים ומולטינומיים",
     "Math/הסתברות/קומבינטוריקה",
     "Math/הסתברות/התפלגויות נפוצות",
-    "Math/הסתברות/משתנים מקריים",
-    "Math/הסתברות/מרחבי הסתברות",
-    "Math/הסתברות/הסתברות מותנית ואי-תלות",
-    "Math/הסתברות",
     "copilot/copilot-conversations/attachments/copilot-image-f216287bae6d2bffe3f49ac40b296bf9f013613022032b22f68d5679e64b6f02.png",
     "copilot/copilot-conversations/attachments/copilot-image-723a8d168b07fff524f8e2af6e7f2c276dcb29bea932a3fcd0ba1d3ac97606fb.png",
     "Assets/uni/Pasted image 20261125154419.png",

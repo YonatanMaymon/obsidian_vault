@@ -11,13 +11,13 @@ tags: [excalidraw]
 
 ## Text Elements
 Needs
-Students, department ^u2qh6NLt
+Users ^u2qh6NLt
 
 Specification
-Rules R1–R5 ^nsV7M3M6
+Requirements ^nsV7M3M6
 
 Code
-FinalGrade.compute ^XgfVzAfi
+Implementation ^XgfVzAfi
 
 validation ^kYnrGyIv
 
@@ -494,8 +494,8 @@ verification ^ywrEBNbI
    "updated": 1,
    "link": null,
    "locked": false,
-   "text": "Needs\nStudents, department",
-   "originalText": "Needs\nStudents, department",
+   "text": "Needs\nUsers",
+   "originalText": "Needs\nUsers",
    "fontSize": 20,
    "fontFamily": 1,
    "textAlign": "center",
@@ -530,8 +530,8 @@ verification ^ywrEBNbI
    "updated": 1,
    "link": null,
    "locked": false,
-   "text": "Specification\nRules R1–R5",
-   "originalText": "Specification\nRules R1–R5",
+   "text": "Specification\nRequirements",
+   "originalText": "Specification\nRequirements",
    "fontSize": 20,
    "fontFamily": 1,
    "textAlign": "center",
@@ -566,8 +566,8 @@ verification ^ywrEBNbI
    "updated": 1,
    "link": null,
    "locked": false,
-   "text": "Code\nFinalGrade.compute",
-   "originalText": "Code\nFinalGrade.compute",
+   "text": "Code\nImplementation",
+   "originalText": "Code\nImplementation",
    "fontSize": 20,
    "fontFamily": 1,
    "textAlign": "center",

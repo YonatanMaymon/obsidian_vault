@@ -1,1 +1,0 @@
-- goal - have the claude work autonomously by giving himself feedback on his job in a loop, thus getting a better final results
