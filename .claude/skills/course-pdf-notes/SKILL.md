@@ -1,11 +1,11 @@
 ---
 name: course-pdf-notes
-description: Turn university course PDFs in this Obsidian vault (lecture slides, הרצאה, תרגול/tirgul sheets, course summaries, any course) into short Hebrew topic-summary notes, one note per subject, plus a lecture-by-lecture hub (שיעורים.md) in University/<course>/. Use this whenever the user attaches or names course PDFs from Assets/pdfs and asks to summarize them, "make notes for each subject", "do it like שיעורים", add the next lecture or tirgul to a course, or turn slides into notes, even if they don't say "skill" or "notes".
+description: Turn university course PDFs in this Obsidian vault (lecture slides, הרצאה, תרגול/tirgul sheets, course summaries, any course) into short Hebrew notes, one per important term, plus a lecture-by-lecture hub (שיעורים.md) in University/<course>/. Use this whenever the user attaches or names course PDFs from Assets/pdfs and asks to summarize them, "make notes for each subject", "do it like שיעורים", add the next lecture or tirgul to a course, or turn slides into notes, even if they don't say "skill" or "notes".
 ---
 
 # Course PDFs → Hebrew topic notes
 
-The user is a university student who keeps course notes in this vault (so far: algorithms, computer architecture, probability). Each time, they hand over a batch of PDFs and want one short Hebrew note per subject, plus a hub that lists the notes by lecture. The rules below come from their corrections across those courses, so following them should make the first draft right without another round of edits.
+The user is a university student who keeps course notes in this vault (so far: algorithms, computer architecture, probability). Each time, they hand over a batch of PDFs and want one short Hebrew note per important term, plus a hub that lists the notes by lecture. They use the notes as a lookup: when they forget what something is, possibly years later, they open its note. The rules below come from their corrections across those courses, so following them should make the first draft right without another round of edits.
 
 ## Where things go
 - **Notes:** `University/<course>/temp/`. This is a staging folder; the user later merges it into the main tree. An earlier attempt that wrote straight into the course folder was reverted.
@@ -16,7 +16,7 @@ The user is a university student who keeps course notes in this vault (so far: a
 ## Content rules
 These are the user's explicit corrections; they matter more than completeness.
 
-1. **Only what the PDFs teach.** No web lookups, no facts from memory, no "standard" formulas or extra explanations the PDF doesn't contain. Keep the PDF's own pointers ("הוכחה בהרצאה", "ראו דוגמאות בכיתה") as they are instead of filling them in. If the user names a backup source (for example the full course notes), use it only for gaps in the main PDFs. The user said "make sure you only include info from the lessons", and they reverted a version that filled in formulas the text extraction had lost.
+1. **Only what the PDFs teach.** No web lookups, no facts from memory, no "standard" formulas or extra explanations the PDF doesn't contain. When the PDF only points elsewhere for a proof, state the result without a proof. If the user names a backup source (for example the full course notes), use it only for gaps in the main PDFs. The user said "make sure you only include info from the lessons", and they reverted a version that filled in formulas the text extraction had lost.
 2. **A summary of subjects and proofs, not of questions.** Include definitions, theorems, claims, corollaries, remarks and their proofs (הגדרה, משפט, טענה, מסקנה, הערה, הוכחה). Leave out the תרגיל / דוגמה / פתרון material: word problems, numeric computations, homework tricks, exam questions. Don't make notes for them, and don't put lines like "**תרגיל:** מצאו..." inside notes. In the user's words: "make notes of subjects and proofs dont make note for the questions", and "this should be a summary".
    - Keep a derivation when it is the proof of a result the PDF states, but phrase it as statement + proof, not as a question. Example: the count of permutations without fixed points, which a later corollary depends on.
    - A one-line illustration of a definition or notation is fine.
@@ -26,13 +26,17 @@ These are the user's explicit corrections; they matter more than completeness.
    - Hebrew notes render right to left, so mark such a table: start its first header cell with `<span class="ltr-table"></span>`, e.g. `| <span class="ltr-table"></span>**D** | **WE** | **$Q_t$** |`. The `ltr-tables` CSS snippet then shows it left to right. Don't reverse the columns in the source.
    - Tables that are Hebrew in the PDF (Hebrew headers, written right to left) get no marker.
    - Excalidraw drawings keep the PDF's orientation: signal flow, inputs and axes on the same side as in the source.
+5. **Each note is a short encyclopedia entry for one term.**
+   - Every term the PDF defines (a הגדרה or a bolded new term), every named theorem or claim, and every notation worth looking up gets its own note, named by the term. Remarks and small claims about a term go in that term's note.
+   - A definition that shows up in the middle of other material still gets its own entry. For example, the indicator variable defined in the Bernoulli section gets a note `[[משתנה מציין]]`, and the Bernoulli note links to it. A subject that only groups terms (like התפלגויות נפוצות) can be a short overview note that links its entries. The user said "dont hide important definitions inside other notes".
+   - Write each entry so it stands on its own and stays true outside the course. State scope as a property of the definition ("ההגדרה היא למרחבים בדידים; מרחבים רציפים דורשים תורת המידה"). Point to other results by linking their note (`[[הסתברות לקבל ערך בקבוצה]]`), not by their place in the lectures. Leave out mentions of the course, lecture or tirgul, and of what comes "later" or "before". The user wants to use the notes "in a couple of years when i need to remember something i learned".
 
 ## Workflow
 
 ### 1. Orient
-- Read the course hub if it exists, and list `University/<course>/temp/` so you extend existing notes instead of duplicating them.
+- Read the course hub if it exists. Its links, plus `University/<course>/temp/`, show which terms already have notes, so you extend those notes instead of duplicating them.
 - For style, read `University/algorithms/שיעורים.md` and two notes from any course's `temp/` folder.
-- Check that each planned note name is unused anywhere in the vault (Glob `**/<name>.md`). Wikilinks resolve by name, so a duplicate name breaks links. Also note older notes elsewhere that cover the same topic, to mention in the report. Don't edit them.
+- Check that each planned note name is unused anywhere in the vault (Glob `**/<name>.md`). Wikilinks resolve by name, so a duplicate name breaks links. Also find older notes elsewhere that cover a planned term; they go in the plan (step 3), and you edit them only if the user approves it there.
 - Name the hub units by lecture number: `הרצאה N` for lectures, `תרגול N` for tirgul sheets. Put the parts of one lecture under a single unit: `Lecture 4a` and `Lecture 4b` both go under `הרצאה 4`. When a PDF spans two lectures, like `Lecture 4c+5`, list it under the later one (`הרצאה 5`). The user asked to "connect 4a and 4b" and to "rename 4c+5 to 5".
 
 ### 2. Render and read the PDFs
@@ -45,12 +49,12 @@ python -I "<skill>/scripts/render_pages.py" "<pdf>" "<outdir>" --zoom 3,7
 ```
 If the script says PyMuPDF is missing, install it outside the vault with the command it prints. Python's `-I` flag keeps an untrusted folder from injecting modules; keep using it.
 
-### 3. Plan the notes
-- Follow the PDF's own section structure: roughly one note per section-level subject. Fold tiny subsections into their parent.
-- When a subject continues in a later PDF with new material, extend the existing note and list it again under the new unit with " – <what was added>".
+### 3. Plan the notes and get approval
+- Plan one entry per important term (rule 5). Let the PDF's section order decide the order of the entries and which unit each one belongs to.
+- When a term continues in a later PDF with new material, extend its existing note and list it again under the new unit with " – <what was added>".
 - **Skip reminders.** Slides titled "Reminder: …" (תזכורת) only repeat what an earlier lecture covered. Don't write notes for them, and don't list the earlier notes again under the new unit, not even as "– תזכורת". In the user's words: "never include reminders since it's been covered in other lectures".
-- Name notes in Hebrew, the way the PDF titles the subject. Keep math out of note names and headings, so heading links (`[[note#heading]]`) keep working.
-- For a big batch, state the plan in a line or two and go ahead. Ask only if something is genuinely ambiguous.
+- Name each note by its term in Hebrew, the way the PDF writes it. Keep math out of note names and headings, so heading links (`[[note#heading]]`) keep working.
+- **Show the full plan and wait.** Before writing any note, list every planned note in chat, grouped by unit. For each one, give its name, one line on what it holds, and whether it is new or extends an existing note (with that note's path). Then stop. Write the notes only after the user approves, including any changes they make to the list. The user asked to see "the list of all of the notes you want to create" and approve it first.
 
 ### 4. Write the notes
 `.claude/CLAUDE.md` already sets the vault style: no frontmatter or H1, a one-line definition first, `###` sections and `#####` subsections, tables with bold headers. On top of that:
@@ -92,6 +96,8 @@ python -I "<skill>/scripts/check_notes.py" --vault "<vault>" --folder "Universit
 - **ERROR** lines are real problems: a missing link, heading or embed, an odd number of `$`, frontmatter or H1, a `|` in table math, or a note missing from the hub. Fix them and rerun.
 - **WARN** lines need a look:
   - question words such as תרגיל or פתרון (rule 2)
+  - course wording such as קורס, הרצאה, תרגול, בהמשך or הקודמת (rule 5); rewrite the sentence so it reads outside the course
+  - several הגדרה labels in one note (rule 5); split them into entries unless they all define the same term
   - a table with no Hebrew in its header and no `ltr-table` marker (rule 4); add the marker if the PDF writes it left to right
   - wide equation rows
   - display math inside a list

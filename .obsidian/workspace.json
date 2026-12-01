@@ -8,31 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ccc400da51803666",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "computer science/Math/הסתברות/הסתברות מותנית ואי-תלות/אי-תלות.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "אי-תלות"
-            }
-          },
-          {
             "id": "97b00cb227a683d5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
+                "file": "University/מבוא להנדסת תוכנה/שיעורים.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "האלגוריתם של קרוסקל"
+              "title": "שיעורים"
+            }
+          },
+          {
+            "id": "258bcd471f36a94d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "computer science/CLRS/algorithms/dynamic programming/תכנות דינאמי.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "תכנות דינאמי"
             }
           }
         ]
@@ -199,8 +199,8 @@
             "state": {
               "type": "copilot-relevant-notes-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "copilot-relevant-notes-view"
+              "icon": "files",
+              "title": "Copilot Relevant Notes"
             }
           },
           {
@@ -234,54 +234,54 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "ccc400da51803666",
+  "active": "b6c7536e6a2e094f",
   "lastOpenFiles": [
-    "University/הסתברות/שיעורים.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות בינומית.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות מולטינומית.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגויות נפוצות.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות גיאומטרית.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות אחידה.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות/התפלגות ברנולי.md",
-    "computer science/Math/הסתברות/משתנים מקריים/הסתברות לקבל ערך בקבוצה.md",
-    "computer science/Math/הסתברות/משתנים מקריים/תומך.md",
-    "computer science/Math/הסתברות/משתנים מקריים/התפלגות.md",
-    "computer science/Math/הסתברות/משתנים מקריים/משתנה מקרי.md",
-    "computer science/Math/הסתברות/התפלגויות נפוצות",
-    "computer science/Math/הסתברות/משתנים מקריים",
-    "copilot/copilot-conversations/agent__move_all_files_from_temp_to_the_apropriate_place_in@20261129_185106.md",
-    "University/הסתברות/temp/אי-תלות.md",
-    "University/הסתברות/temp/התפלגות.md",
-    "University/הסתברות/temp/תומך.md",
-    "University/הסתברות/שיעורים.md.tmp.7912.8c4d5d966b88",
-    "University/הסתברות/temp/הסתברות לקבל ערך בקבוצה.md",
-    "University/הסתברות/temp/התפלגות בינומית.md",
-    "University/הסתברות/temp/התפלגויות נפוצות.md",
-    "University/הסתברות/temp/התפלגות גיאומטרית.md",
-    "University/הסתברות/temp/התפלגות מולטינומית.md",
-    "University/הסתברות/temp/התפלגות אחידה.md",
-    "University/הסתברות/temp/התפלגות ברנולי.md",
-    "University/הסתברות/שיעורים.md.tmp.7912.da65fac581ce",
-    "copilot/copilot-conversations/agent__course-pdf-notes_intro_prob_tirgul_06.pdf_make_sure_you_only_summerize_and@20261129_174912.md",
-    "Assets/pdfs/Tirgul7.pdf",
-    "Assets/pdfs/Unconfirmed 466271.crdownload",
-    "Assets/pdfs/intro_prob_tirgul_06.pdf",
-    "Assets/pdfs/Unconfirmed 942387.crdownload",
+    "copilot/copilot-conversations/agent__מטרת_הקבצים_פה_היא_לזכור_את_מה_שאני_לומד_@20261201_124052.md",
+    "copilot/copilot-conversations/agent__שלום@20261201_123520.md",
+    "copilot/copilot-conversations/agent__תעבור_על_כל_הפתקים_בהרצאה_5,_אני_רוצה_שתקצ@20261201_123431.md",
+    "University/מבוא להנדסת תוכנה/temp/בדיקות תוכנה.md",
+    "University/מבוא להנדסת תוכנה/שיעורים.md",
+    "University/מבוא להנדסת תוכנה/temp/בדיקות מוטציה (Mutation Testing).md",
     "To do.md",
-    "computer science/CLRS/algorithms/graph algorithms/shortest paths/שיטת העדכון והאלגוריתם הכללי של SSSP.md",
+    "University/algorithms/homework/מטלה 3.md",
+    "copilot/copilot-conversations/agent__in_latex_how_do_i_say_one_group_is_in@20261130_193626.md",
+    "computer science/CLRS/algorithms/dynamic programming/תכנות דינאמי.md",
     "University/algorithms/שיעורים.md",
+    "computer science/CLRS/algorithms/dynamic programming/וריאציה של Subset-Sum.md",
+    "copilot/copilot-conversations/agent__עוד_לא_כתבתי_פתרון_פורמאלי_עבור_הסעיפים,_@20261130_185503.md",
+    "copilot/copilot-conversations/attachments/copilot-image-267010df410aad7fddd27148388f5aca6fad1c997fa54f80073e37f918423840.png",
+    "copilot/copilot-conversations/agent__how_do_i_do_the_latex_of_a_function_with@20261130_184320.md",
+    "University/algorithms/homework/מטלת בית 2.md",
+    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
+    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של פרים.md",
+    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/עצים פורשים מינימליים (MST).md",
+    "Math/הסתברות/הסתברות.md",
+    "Math/הסתברות/קומבינטוריקה/מקדמים בינומיים ומולטינומיים/משולש פסקל.md",
+    "Math/הסתברות/קומבינטוריקה/מקדמים בינומיים ומולטינומיים/המקדם הבינומי.md",
+    "Math/הסתברות/קומבינטוריקה/בחירת k איברים מתוך n.md",
+    "Math/הסתברות/קומבינטוריקה/קומבינטוריקה.md",
+    "Math/הסתברות/הסתברות מותנית ואי-תלות/אי-תלות.md",
+    "computer science/CLRS/algorithms/graph algorithms/shortest paths/האלגוריתם של בלמן-פורד.md",
+    "University/מבוא להנדסת תוכנה/temp/כיסוי קוד (Code Coverage).md",
+    "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md.tmp.23132.476de7234fe0",
+    "Math/הסתברות/הסתברות.md.tmp.23132.280b6dc7848d",
+    "Math/הסתברות/קומבינטוריקה/פרמוטציות",
+    "Math/הסתברות/קומבינטוריקה/מקדמים בינומיים ומולטינומיים",
+    "Math/הסתברות/קומבינטוריקה",
+    "Math/הסתברות/התפלגויות נפוצות",
+    "Math/הסתברות/משתנים מקריים",
+    "Math/הסתברות/מרחבי הסתברות",
+    "Math/הסתברות/הסתברות מותנית ואי-תלות",
+    "Math/הסתברות",
     "copilot/copilot-conversations/attachments/copilot-image-f216287bae6d2bffe3f49ac40b296bf9f013613022032b22f68d5679e64b6f02.png",
     "copilot/copilot-conversations/attachments/copilot-image-723a8d168b07fff524f8e2af6e7f2c276dcb29bea932a3fcd0ba1d3ac97606fb.png",
     "Assets/uni/Pasted image 20261125154419.png",
     "Assets/uni/Pasted image 20261125153433.png",
     "copilot/copilot-conversations/attachments/copilot-image-b0fc0208cbde10fa64924c704d952dae828bc6619eb1921fb2703fdafcaddaa4.png",
     "Assets/uni/Pasted image 20261125141827.png",
-    "University/מבנה מחשבים/home work/ex 4.md.tmp.34704.7456de2ae8b3",
     "copilot/copilot-conversations/attachments/copilot-image-fde9f4d7ffb05fc125e716afda3453d2904ab1890c13a0e23c5246e5cdea0e05.png",
     "Assets/uni/Pasted image 20261125134504.png",
-    "University/מבנה מחשבים/home work/ex 4.md.tmp.34704.fbefc6ef8e0a",
     "copilot/copilot-conversations/attachments/copilot-image-df0fac973e7add05a3c7df02bcc24dae508b2c656fd122a3c50528016ef38e85.png",
-    "Assets/uni/Pasted image 20261124184842.png",
     "Untitled.canvas"
   ]
 }

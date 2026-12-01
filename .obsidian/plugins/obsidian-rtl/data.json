@@ -6,10 +6,6 @@
     "Business/talbi project/סיכום.md": "rtl",
     "Business/villeta/פרטים ווילטה.md": "rtl",
     "Business/kalazimmer/תיאור מוצר.md": "rtl",
-    "computer science/Math/Calculus/נוסחאות חשובות.md": "rtl",
-    "computer science/Math/Calculus/שיטות שיערוך ערך של פונקציות.md": "rtl",
-    "computer science/Math/Calculus/פונקציה.md": "rtl",
-    "computer science/Math/linear algebra/דטרמיננטה- determinant.md": "auto",
     "computer science/computer structure/Computer structure.md": "ltr",
     "computer science/CLRS/data structures/data structures/ייצוג גרפים.md": "rtl",
     "computer science/CLRS/algorithms/graph algorithms/graph traversal/DFS/סדר מיון טופולוגי.md": "rtl",
@@ -61,7 +57,10 @@
     "University/מבנה מחשבים/temp/תבניות אסמבלי נפוצות.md": "rtl",
     "University/מבנה מחשבים/temp/קריאות לפונקציות ב-MIPS.md": "rtl",
     "University/מבנה מחשבים/temp/פקודות MIPS ואסמבלר.md": "rtl",
-    "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl"
+    "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl",
+    "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md": "rtl",
+    "University/מבוא להנדסת תוכנה/temp/כיסוי קוד (Code Coverage).md": "rtl",
+    "University/מבוא להנדסת תוכנה/temp/בדיקות תוכנה.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,

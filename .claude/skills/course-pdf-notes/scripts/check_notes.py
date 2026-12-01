@@ -16,6 +16,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 HEB = "\u0590-\u05FF"
 # Exercise labels ("**תרגיל 3.**", "**פתרון:**") and imperative question verbs.
 QUESTION_PATTERNS = (r"\*\*תרגיל", r"\*\*פתרון", rf"(?<![{HEB}])(מצאו|חשבו|הוכיחו)(?![{HEB}])")
+# Wording that ties a note to the course ("בהמשך הקורס", "בהרצאה", "הטענה הקודמת").
+COURSE_PATTERN = r"\w*(קורס|הרצא|כיתה|תרגול|בהמשך|ראינו|הקוד[םמ]|scope)\w*"
 WIDE_ROW = 75  # rough visible-glyph budget for one display-math row
 
 
@@ -109,6 +111,14 @@ def main():
             m = re.search(pat, body)
             if m:
                 warn(f"{name}: contains '{m.group(0)}' - make sure it is not an exercise/question")
+
+        if f != hub:
+            found = sorted({m.group(0) for m in re.finditer(COURSE_PATTERN, body)})
+            if found:
+                warn(f"{name}: course wording {found} - rewrite it to read outside the course (rule 5)")
+            n_defs = len(re.findall(r"\*\*הגדרה", body))
+            if n_defs > 1:
+                warn(f"{name}: {n_defs} definitions - give each new term its own note unless they define the same term (rule 5)")
 
         for m in re.finditer(r"\$\$(.+?)\$\$", body, re.S):
             tex = m.group(1)

@@ -5,7 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
       "query": "path:\"computer science/CLRS\"",
@@ -15,7 +15,7 @@
       }
     },
     {
-      "query": "path:\"computer science/Math\"",
+      "query": "path:\"Math/\"",
       "color": {
         "a": 1,
         "rgb": 11894492
@@ -81,6 +81,6 @@
   "repelStrength": 9.87654320987654,
   "linkStrength": 0.403609756097561,
   "linkDistance": 340,
-  "scale": 0.4112593773514241,
+  "scale": 0.4229348321262336,
   "close": false
 }
