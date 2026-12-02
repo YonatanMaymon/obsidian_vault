@@ -57,7 +57,8 @@
     "University/מבנה מחשבים/temp/פקודות MIPS ואסמבלר.md": "rtl",
     "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl",
     "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md": "rtl",
-    "computer science/coding/software testing/בדיקות קומבינטוריות (Pairwise).md": "rtl"
+    "computer science/coding/software testing/בדיקות קומבינטוריות (Pairwise).md": "rtl",
+    "computer science/coding/software testing/בדיקות תוכנה.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,
