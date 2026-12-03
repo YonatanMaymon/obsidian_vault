@@ -22,6 +22,16 @@
             }
           },
           {
+            "id": "f7a799aaac2875c6",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-turn-diff-view",
+              "state": {},
+              "icon": "file-diff",
+              "title": "מטלה 3.md"
+            }
+          },
+          {
             "id": "7c4955b08dec724e",
             "type": "leaf",
             "state": {
@@ -218,7 +228,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 744.498291015625
+    "width": 744.498291015625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -236,6 +247,7 @@
   },
   "active": "258bcd471f36a94d",
   "lastOpenFiles": [
+    "University/algorithms/homework/מטלה 3.md.tmp.27048.b70d4f385425",
     "computer science/CLRS/algorithms/dynamic programming/תת-סדרה עולה מקסימלית (LIS).md",
     "University/algorithms/שיעורים.md",
     "computer science/CLRS/algorithms/dynamic programming/וריאציה של Subset-Sum.md",
@@ -264,7 +276,6 @@
     "University/מבנה מחשבים/temp/ארכיטקטורת MIPS.md",
     "University/מבנה מחשבים/temp/קריאות לפונקציות ב-MIPS.md",
     "University/מבנה מחשבים/temp/תבניות אסמבלי נפוצות.md",
-    "University/מבנה מחשבים/temp/פקודות MIPS ואסמבלר.md",
     "computer science/computer structure/architecture/ISA ומיקרו-ארכיטקטורה.md.tmp.18388.d6e2e2c26bef",
     "Assets/pdfs/Lecture 6 - Single Cycle.pdf",
     "Assets/pdfs/Unconfirmed 699759.crdownload",
