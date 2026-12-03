@@ -38,7 +38,7 @@ These are the user's explicit corrections; they matter more than completeness.
 ### 1. Orient
 - Read the course hub if it exists. Its links, plus `University/<course>/temp/`, show which terms already have notes, so you extend those notes instead of duplicating them.
 - For style, read `University/מבוא להנדסת תוכנה/שיעורים.md` (hub) and two of the notes it links.
-- Check that each planned note name is unused anywhere in the vault (Glob `**/<name>.md`). Wikilinks resolve by name, so a duplicate name breaks links. Also find older notes elsewhere that cover a planned term; they go in the plan (step 3), and you edit them only if the user approves it there.
+- Check that each planned note name is unused anywhere in the vault (Glob `**/<name>.md`). Wikilinks resolve by name, so a duplicate name breaks links. Also find older notes elsewhere that cover a planned term and list them in the plan (step 3). Where the new material fits an older note, give it a short addition or a cross-link to the new note; the user said "you can eddit older notes if it fits". Don't restructure or rewrite older notes beyond that.
 
 ### 2. Render and read the PDFs
 ```
@@ -112,7 +112,7 @@ Keep it short:
 - where the notes are, with the note list per hub topic
 - what you left out on purpose (exercises and examples)
 - the figures you made
-- older notes elsewhere in the vault that overlap and were left untouched
+- older notes you added to or cross-linked, and overlapping ones left untouched
 - the checks you ran
 
 If the user corrects something general along the way, update this skill so the next course benefits.

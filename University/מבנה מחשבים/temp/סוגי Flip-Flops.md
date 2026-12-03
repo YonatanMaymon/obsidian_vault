@@ -1,4 +1,4 @@
-**סוגי Flip‑Flops** בתרגול הם D, JK ו‑T: [[פליפ-פלופ (Flip-Flop)|פליפ-פלופים]] מבוססי קצה (edge triggered). בכניסת השעון מסומן משולש ל‑positive edge, ועיגול לפני המשולש ל‑negative edge.
+**סוגי Flip‑Flops** D, JK ו‑T הם [[פליפ-פלופ (Flip-Flop)|פליפ-פלופים]] מבוססי קצה (edge triggered). בכניסת השעון מסומן משולש ל‑positive edge, ועיגול לפני המשולש ל‑negative edge.
 
 ![[Edge-triggered FF symbols.excalidraw]]
 

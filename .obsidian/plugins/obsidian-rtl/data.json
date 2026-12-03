@@ -58,7 +58,11 @@
     "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl",
     "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md": "rtl",
     "computer science/coding/software testing/בדיקות קומבינטוריות (Pairwise).md": "rtl",
-    "computer science/coding/software testing/בדיקות תוכנה.md": "rtl"
+    "computer science/coding/software testing/בדיקות תוכנה.md": "rtl",
+    "University/מבנה מחשבים/temp/יחידת בקרה (Control Unit).md": "rtl",
+    "University/מבנה מחשבים/temp/מסלול נתונים (Datapath).md": "rtl",
+    "University/מבנה מחשבים/temp/מימוש חד-מחזורי של MIPS.md": "rtl",
+    "University/מבנה מחשבים/temp/ארגון זיכרון ב-MIPS.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,

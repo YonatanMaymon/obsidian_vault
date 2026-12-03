@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "University/מבנה מחשבים/שיעורים.md",
+                "file": "University/algorithms/homework/מטלה 3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "שיעורים"
+              "title": "מטלה 3"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
+                "file": "computer science/CLRS/algorithms/dynamic programming/תת-סדרה עולה מקסימלית (LIS).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "האלגוריתם של קרוסקל"
+              "title": "תת-סדרה עולה מקסימלית (LIS)"
             }
           }
         ]
@@ -236,43 +236,45 @@
   },
   "active": "258bcd471f36a94d",
   "lastOpenFiles": [
-    "copilot/copilot-conversations/agent__course-pdf-notes_Lecture_6_-_Single_Cycle.pdf@20261202_125129.md",
+    "computer science/CLRS/algorithms/dynamic programming/תת-סדרה עולה מקסימלית (LIS).md",
+    "University/algorithms/שיעורים.md",
+    "computer science/CLRS/algorithms/dynamic programming/וריאציה של Subset-Sum.md",
+    "University/algorithms/homework/מטלה 3.md",
+    "To do.md",
+    "copilot/copilot-conversations/attachments/copilot-image-4f83d6b6f58a86e8b894d76e5e938dc47a13d8893bb61d750518cec9c41377b7.png",
+    "University/algorithms/homework/מטלה 3.md.tmp.27048.4c3054e6ec40",
+    "copilot/copilot-conversations/agent__האם_פתריתי_נכון_את_א_והאם_אני_בכיוון_הנכו@20261202_193619.md",
+    "copilot/copilot-conversations/attachments/copilot-image-7c5e1160e8ee511bcc7aa714f5663268acc4f1dde6000cf689af3db3da8a4221.png",
+    "computer science/CLRS/algorithms/dynamic programming/תכנות דינאמי.md",
+    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של פרים.md",
+    "copilot/copilot-conversations/agent__האם_למדנו_איזה_שהוא_עקרון_על_כך_שאם_הוספנ@20261202_175220.md",
+    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
+    "University/algorithms/homework/מטלת בית 2.md",
+    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/עצים פורשים מינימליים (MST).md",
+    "University/מבנה מחשבים/temp/מחזור ביצוע פקודה.md",
+    "copilot/copilot-conversations/agent__how_do_i_write_not_in_in_latex@20261202_142406.md",
+    "computer science/coding/software testing/אימות ותיקוף.md",
+    "Assets/Excalidraw/Verification vs validation.excalidraw.md",
+    "University/מבוא להנדסת תוכנה/שיעורים.md",
+    "computer science/coding/software testing/בדיקות תוכנה.md",
+    "University/מבנה מחשבים/temp/יחידת בקרה (Control Unit).md",
+    "University/מבנה מחשבים/שיעורים.md",
+    "University/מבנה מחשבים/temp/מימוש חד-מחזורי של MIPS.md",
+    "University/מבנה מחשבים/temp/מסלול נתונים (Datapath).md",
+    "University/מבנה מחשבים/temp/ארכיטקטורת MIPS.md",
+    "University/מבנה מחשבים/temp/קריאות לפונקציות ב-MIPS.md",
+    "University/מבנה מחשבים/temp/תבניות אסמבלי נפוצות.md",
+    "University/מבנה מחשבים/temp/פקודות MIPS ואסמבלר.md",
+    "computer science/computer structure/architecture/ISA ומיקרו-ארכיטקטורה.md.tmp.18388.d6e2e2c26bef",
     "Assets/pdfs/Lecture 6 - Single Cycle.pdf",
     "Assets/pdfs/Unconfirmed 699759.crdownload",
     "Assets/pdfs/Lecture 6 - Single Cycle.pptx",
     "Assets/pdfs/Unconfirmed 621160.crdownload",
-    "University/algorithms/homework/מטלה 3.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של קרוסקל.md",
-    "University/algorithms/שיעורים.md",
-    "computer science/CLRS/algorithms/graph algorithms/minimum spanning trees/האלגוריתם של פרים.md",
-    "computer science/CLRS/algorithms/dynamic programming/תכנות דינאמי.md",
-    "computer science/computer structure/sequential circuits/פליפ-פלופ (Flip-Flop).md",
-    "computer science/coding/software testing/בדיקות מוטציה (Mutation Testing).md",
-    "University/מבוא להנדסת תוכנה/שיעורים.md",
-    "University/מבנה מחשבים/home work/ex 4.md",
-    "University/מבנה מחשבים/home work/ex 2.md",
-    "University/מבנה מחשבים/home work/ex 3.md",
-    "computer science/CLRS/algorithms/dynamic programming/וריאציה של Subset-Sum.md",
-    "Assets/Excalidraw/WE edge vs level.excalidraw.md",
-    "computer science/computer structure/architecture/שכבות הפשטה.md",
-    "computer science/computer structure/architecture/שיקולי תכנון - ביצועים, עלות והספק.md",
-    "computer science/computer structure/architecture/ISA ומיקרו-ארכיטקטורה.md",
-    "copilot/copilot-conversations/agent__תיצור_טבלה@20261201_145940.md",
-    "computer science/CLRS/algorithms/dynamic programming/תת-סדרה עולה מקסימלית (LIS).md",
-    "To do.md",
-    "computer science/coding/software testing/בדיקות תוכנה.md",
-    "copilot/copilot-conversations/agent__מה_זה_אורקל@20261201_132355.md",
-    "computer science/coding/software testing/בדיקות קומבינטוריות (Pairwise).md",
-    "computer science/coding/software design/Software design.md",
-    "computer science/coding/Coding.md",
-    "computer science/coding/object oriented programming/אי-שינוי (Immutability).md",
     "computer science/coding/software testing",
     "computer science/coding/software design",
     "computer science/coding/object oriented programming",
     "computer science/coding/java",
     "copilot/copilot-conversations/attachments/copilot-image-267010df410aad7fddd27148388f5aca6fad1c997fa54f80073e37f918423840.png",
-    "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md.tmp.23132.476de7234fe0",
-    "Math/הסתברות/הסתברות.md.tmp.23132.280b6dc7848d",
     "copilot/copilot-conversations/attachments/copilot-image-f216287bae6d2bffe3f49ac40b296bf9f013613022032b22f68d5679e64b6f02.png",
     "copilot/copilot-conversations/attachments/copilot-image-723a8d168b07fff524f8e2af6e7f2c276dcb29bea932a3fcd0ba1d3ac97606fb.png",
     "Assets/uni/Pasted image 20261125154419.png",
@@ -280,8 +282,6 @@
     "copilot/copilot-conversations/attachments/copilot-image-b0fc0208cbde10fa64924c704d952dae828bc6619eb1921fb2703fdafcaddaa4.png",
     "Assets/uni/Pasted image 20261125141827.png",
     "copilot/copilot-conversations/attachments/copilot-image-fde9f4d7ffb05fc125e716afda3453d2904ab1890c13a0e23c5246e5cdea0e05.png",
-    "Assets/uni/Pasted image 20261125134504.png",
-    "copilot/copilot-conversations/attachments/copilot-image-df0fac973e7add05a3c7df02bcc24dae508b2c656fd122a3c50528016ef38e85.png",
     "Untitled.canvas"
   ]
 }

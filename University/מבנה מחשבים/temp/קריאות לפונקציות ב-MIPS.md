@@ -53,13 +53,15 @@ addi $sp, $sp, +4
 ```
 L_func1: addi $sp, $sp, -12   # allocate 3 words on the stack
          sw   $ra, +8($sp)    # $ra will be overwritten by jal
-         sw   $s0, +4($sp)    # $s0 is callee-saved, so func1 must save it
+         sw   $s0, +4($sp)    # $s0 is callee-saved, 
+						      #so func1 must save it
          …
-         sw   $t3, ($sp)      # $t3 is caller-saved, so func1 should save it
+         sw   $t3, ($sp)      # $t3 is caller-saved, 
+					          #so func1 should save it
          move $a0, $s2        # prepare arguments for call
          jal  L_func2
          move $s0, $v0        # do something with return value
-         lw   $t3, ($sp)      # restore $t3, func2 might have changed it
+         lw   $t3, ($sp)      # func2 might have changed it
          …
          lw   $s0, +4($sp)    # restore $s0, we changed it
          lw   $ra, +8($sp)    # restore $ra, we need it shortly
