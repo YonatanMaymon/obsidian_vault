@@ -6,7 +6,7 @@ sessionId: "ad858b35-394d-46e9-a8d5-fae76c776683"
 topic: "hw3_2027a.pdf תציין את הפתרון שלי לשעורי הבית, תעבור שאלה שא…"
 tags:
   - copilot-conversation
-usage: '{"usedTokens":101599,"contextWindow":1000000,"inputTokens":2,"outputTokens":8,"cacheReadTokens":85146,"cacheWriteTokens":16443,"updatedAt":1796312628103}'
+usage: '{"usedTokens":106966,"contextWindow":1000000,"inputTokens":2,"outputTokens":261,"cacheReadTokens":105497,"cacheWriteTokens":1206,"updatedAt":1796314685757}'
 ---
 
 **user**: [[hw3_2027a.pdf]] תציין את הפתרון שלי לשעורי הבית, תעבור שאלה שאלה ותבדוק האם פתרתי נכון
@@ -203,3 +203,14 @@ $B$ שלילי כי ערך המשחק הוא הסכום של A פחות הסכו
 - פירוט ה‑union‑find בסיבוכיות של 4ג.
 - הסימון n/v בשאלה 2.
 [Timestamp: 2026/12/03 17:41:22]
+
+**user**: תקצר את זה
+[Timestamp: 2026/12/03 18:17:49]
+
+**ai**: I shortened the explanation in question 7ב of [[מטלה 3]] from five lines to two:
+
+> $L(i)$ הוא סכום התת סדרה המקסימאלית בתוך $a_{1},\dots,a_{i}$, ו$R(n-i)$ בתוך $a_{i+1},\dots,a_{n}$.
+> בכל שתי תתי סדרות זרות אחת נגמרת לפני שהשנייה מתחילה, ולכן יש i שמפריד ביניהן, וכל חלוקה כזו נבדקת במקסימום.
+
+I left out the full two-direction proof, since dynamic programming answers don't need formal correctness. The idea that justifies the formula stays: every pair of disjoint subsequences is separated by some i.
+[Timestamp: 2026/12/03 18:17:49]
