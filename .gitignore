@@ -1,0 +1,11 @@
+# Obsidian window/tab state (changes constantly, causes pull conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Copilot cache and chat history
+.copilot/model-catalog-cache.json
+copilot/copilot-conversations/
+
+# PDFs
+*.pdf
+*.PDF
