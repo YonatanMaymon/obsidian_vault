@@ -13,18 +13,18 @@
 | + | rem(u) | dst, src1, src2 | dst = src1 % src2 |
 |  | sub(u) | dst, src1, src2 | dst = src1 - src2 |
 
-| <span class="ltr-table"></span>**P** | **Op** | **Operands** | **Description** |
-| --- | --- | --- | --- |
-|  | and(i) | dst, src1, src2 | dst = src1 & src2 |
-|  | nor | dst, src1, src2 | dst = ~(src1 \| src2) |
-| + | not | dst, src | dst = ~src |
-|  | or(i) | dst, src1, src2 | dst = src1 \| src2 |
-| + | rol | dst, src1, src2 | Rotate Left |
-| + | ror | dst, src1, src2 | Rotate Right |
-|  | sll(v) | dst, src1, src2 | Shift Left Logical |
-|  | sra(v) | dst, src1, src2 | Shift Right Arithmetic |
-|  | srl(v) | dst, src1, src2 | Shift Right Logical |
-|  | xor(i) | dst, src1, src2 | dst = src1 ^ src2 |
+| <span class="ltr-table"></span>**P** | **Op** | **Operands**    | **Description**        |
+| ------------------------------------ | ------ | --------------- | ---------------------- |
+|                                      | and(i) | dst, src1, src2 | dst = src1 & src2      |
+|                                      | nor    | dst, src1, src2 | dst = ~(src1 \| src2)  |
+| +                                    | not    | dst, src        | dst = ~src             |
+|                                      | or(i)  | dst, src1, src2 | dst = src1 \| src2     |
+| +                                    | rol    | dst, src1, src2 | Rotate Left            |
+| +                                    | ror    | dst, src1, src2 | Rotate Right           |
+|                                      | sll(v) | dst, src1, src2 | Shift Left Logical     |
+|                                      | sra(v) | dst, src1, src2 | Shift Right Arithmetic |
+|                                      | srl(v) | dst, src1, src2 | Shift Right Logical    |
+|                                      | xor(i) | dst, src1, src2 | dst = src1 ^ src2      |
 
 ### Set, Jump ו-Branch
 | <span class="ltr-table"></span>**P** | **Op** | **Operands** | **Description** |
@@ -53,17 +53,17 @@
 |  | bne | src1, src2, label | Branch if src1 != src2 |
 
 ### Load, Store, Move ושונות
-| <span class="ltr-table"></span>**P** | **Op** | **Operands** | **Description** |
-| --- | --- | --- | --- |
-|  | lb(u) | dst, src, off | Load byte |
-|  | lh(u) | dst, src, off | Load half-word |
-|  | lw | dst, src, off | Load word |
-|  | sb | src1, src2, off | Store byte |
-|  | sh | src1, src2, off | Store half-word |
-|  | sw | src1, src2, off | Store word |
-|  | lui | dst, imm | Load upper immediate |
-| + | li | dst, imm | Load immediate |
-| + | la | dst, off | Load address |
+| <span class="ltr-table"></span>**P** | **Op** | **Operands**    | **Description**      |
+| ------------------------------------ | ------ | --------------- | -------------------- |
+|                                      | lb(u)  | dst, src, off   | Load byte            |
+|                                      | lh(u)  | dst, src, off   | Load half-word       |
+|                                      | lw     | dst, src, off   | Load word            |
+|                                      | sb     | src1, src2, off | Store byte           |
+|                                      | sh     | src1, src2, off | Store half-word      |
+|                                      | sw     | src1, src2, off | Store word           |
+|                                      | lui    | dst, imm        | Load upper immediate |
+| +                                    | li     | dst, imm        | Load immediate       |
+| +                                    | la     | dst, off        | Load address         |
 
 | <span class="ltr-table"></span>**P** | **Op** | **Operands** | **Description** |
 | --- | --- | --- | --- |
