@@ -51,7 +51,7 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": "4.1.1",
+  "lastDismissedVersion": "4.1.2",
   "lastShownStartupVersion": "4.1.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
@@ -143,6 +143,20 @@
       "providerId": "836c2f16-8bfc-453d-a3b6-a950d03ec6f2",
       "addedAt": 1793613047393,
       "apiKeyKeychainId": null
+    },
+    "9dbae954-024d-43c6-a0ef-fb18a696859f": {
+      "providerType": "google",
+      "displayName": "Google",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "enableCors": false,
+      "requiresApiKey": true,
+      "origin": {
+        "kind": "byok",
+        "catalogProviderId": "google"
+      },
+      "providerId": "9dbae954-024d-43c6-a0ef-fb18a696859f",
+      "addedAt": 1796748634317,
+      "apiKeyKeychainId": "copilot-vcf5248df-provider-google-api-key"
     }
   },
   "configuredModels": [
@@ -195,6 +209,105 @@
       },
       "configuredModelId": "13177477-e75e-43e0-84b8-0b01613a5f88",
       "configuredAt": 1796121335364
+    },
+    {
+      "configuredModelId": "263e4aa3-98ea-4b2e-9e01-6f2e8f94b75c",
+      "providerId": "9dbae954-024d-43c6-a0ef-fb18a696859f",
+      "info": {
+        "id": "gemini-4-carbon",
+        "displayName": "Gemini 4 Carbon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 32768
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-10",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1
+        }
+      },
+      "configuredAt": 1796748634320
+    },
+    {
+      "configuredModelId": "983dc4d4-7bce-4cc5-863d-a7697a3be50e",
+      "providerId": "9dbae954-024d-43c6-a0ef-fb18a696859f",
+      "info": {
+        "id": "gemini-4-neon",
+        "displayName": "Gemini 4 Neon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-18",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cacheRead": 0.15
+        }
+      },
+      "configuredAt": 1796748634320
+    },
+    {
+      "configuredModelId": "90a5bb8e-a133-4b51-9b13-8ab1aba9a442",
+      "providerId": "9dbae954-024d-43c6-a0ef-fb18a696859f",
+      "info": {
+        "id": "gemini-4-hydrogen",
+        "displayName": "Gemini 4 Hydrogen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-12",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredAt": 1796748634320
     }
   ],
   "backends": {
@@ -204,6 +317,20 @@
         "dd7fcc0c-3ea3-48ce-bf05-799116130c3b",
         "e8d186af-3985-4ef3-b9b3-075f2780fe0b",
         "7e1d8fba-f3c8-467d-9fe7-405cc7fc7fb1"
+      ]
+    },
+    "chat": {
+      "enabledModels": [
+        "263e4aa3-98ea-4b2e-9e01-6f2e8f94b75c",
+        "983dc4d4-7bce-4cc5-863d-a7697a3be50e",
+        "90a5bb8e-a133-4b51-9b13-8ab1aba9a442"
+      ]
+    },
+    "opencode": {
+      "enabledModels": [
+        "263e4aa3-98ea-4b2e-9e01-6f2e8f94b75c",
+        "983dc4d4-7bce-4cc5-863d-a7697a3be50e",
+        "90a5bb8e-a133-4b51-9b13-8ab1aba9a442"
       ]
     }
   },

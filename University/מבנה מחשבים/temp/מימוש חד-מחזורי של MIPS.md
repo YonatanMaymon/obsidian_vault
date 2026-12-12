@@ -82,3 +82,18 @@ $$t_{\text{cycle}}\ge t_{\text{fetch}}+t_{\text{decode}}+t_{\text{execute}}+t_{\
 	- R-type: `PC → I-Mem → RegFile → ALU → RegFile`
 	- branch: `PC → I-Mem → RegFile → ALU → PC`
 	- jump: `PC → I-Mem → PC`
+
+### ביצועים
+כל סוג פקודה משתמש ביחידות אחרות, ולכן צריך זמן אחר. למשל:
+
+| <span class="ltr-table"></span>**Instruction class** | **Instruction memory** | **Register read** | **ALU operation** | **Data memory** | **Register write** | **Total** |
+| --- | --- | --- | --- | --- | --- | --- |
+| R-type | 200 | 50 | 100 | 0 | 50 | 400 ps |
+| Load word | 200 | 50 | 100 | 200 | 50 | 600 ps |
+| Store word | 200 | 50 | 100 | 200 | | 550 ps |
+| Branch | 200 | 50 | 100 | 0 | | 350 ps |
+| Jump | 200 | | | | | 200 ps |
+
+- המחזור חייב להתאים לנתיב הארוך ביותר (lw), ולכן בשאר הפקודות הזמן מתבזבז: תמיד משלמים על ה‑worst case.
+- מחזור באורך משתנה (לפי הפקודה) אינו מעשי: הפקודה ידועה רק אחרי ה‑fetch, וקשה מאוד לשנות את השעון באמצע מחזור.
+- הפתרונות: [[מימוש רב-מחזורי של MIPS]] ו‑[[צנרת MIPS]].

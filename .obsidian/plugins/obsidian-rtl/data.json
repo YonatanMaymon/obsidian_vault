@@ -56,7 +56,7 @@
     "University/מבנה מחשבים/temp/קריאות לפונקציות ב-MIPS.md": "rtl",
     "University/מבנה מחשבים/temp/פקודות MIPS ואסמבלר.md": "rtl",
     "University/מבנה מחשבים/temp/מכונות Moore ו-Mealy.md": "rtl",
-    "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md": "rtl",
+    "Math/הסתברות/התפלגויות נפוצות/פיצול פואסון.md": "auto",
     "computer science/coding/software testing/בדיקות קומבינטוריות (Pairwise).md": "rtl",
     "computer science/coding/software testing/בדיקות תוכנה.md": "rtl",
     "University/מבנה מחשבים/temp/יחידת בקרה (Control Unit).md": "rtl",
@@ -64,7 +64,10 @@
     "University/מבנה מחשבים/temp/מימוש חד-מחזורי של MIPS.md": "rtl",
     "University/מבנה מחשבים/temp/ארגון זיכרון ב-MIPS.md": "rtl",
     "University/algorithms/homework/מטלה 3.md": "rtl",
-    "computer science/CLRS/algorithms/graph algorithms/shortest paths/מסלולים קצרים ביותר ב-DAG.md": "rtl"
+    "computer science/CLRS/algorithms/graph algorithms/shortest paths/מסלולים קצרים ביותר ב-DAG.md": "rtl",
+    "Math/הסתברות/התפלגויות נפוצות/משפט גבול פואסון.md": "rtl",
+    "Math/הסתברות/התפלגויות נפוצות/התפלגות בינומית שלילית.md": "rtl",
+    "computer science/CLRS/algorithms/graph algorithms/shortest paths/שיטת העדכון והאלגוריתם הכללי של SSSP.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,

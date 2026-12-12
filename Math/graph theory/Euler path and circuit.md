@@ -1,5 +1,7 @@
 An Euler circuit is a closed walk in a [[Graph]] that uses every edge exactly once; an Euler path does the same but may end at a different vertex than it started. Hierholzer's algorithm finds one in linear time, much like [[חיפוש לעומק (DFS)|DFS]].
 
+Proofs of the undirected conditions (in Hebrew): [[מסלול ומעגל אוילר]].
+
 ### Existence Conditions
 
 | **Graph type** | **Euler circuit**                          | **Euler path**                                                       |

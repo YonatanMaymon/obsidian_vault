@@ -4,3 +4,4 @@ Graph theory is the branch of math that studies [[Graph|graphs]], structures of 
 - [[Graph]]
 - [[DAG]]
 - [[Euler path and circuit]]
+	- [[מסלול ומעגל אוילר]]
