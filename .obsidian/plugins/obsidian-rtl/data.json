@@ -67,7 +67,8 @@
     "computer science/CLRS/algorithms/graph algorithms/shortest paths/מסלולים קצרים ביותר ב-DAG.md": "rtl",
     "Math/הסתברות/התפלגויות נפוצות/משפט גבול פואסון.md": "rtl",
     "Math/הסתברות/התפלגויות נפוצות/התפלגות בינומית שלילית.md": "rtl",
-    "computer science/CLRS/algorithms/graph algorithms/shortest paths/שיטת העדכון והאלגוריתם הכללי של SSSP.md": "rtl"
+    "computer science/CLRS/algorithms/graph algorithms/shortest paths/שיטת העדכון והאלגוריתם הכללי של SSSP.md": "rtl",
+    "computer science/CLRS/algorithms/graph algorithms/shortest paths/וידוא פונקציית מרחק.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,
