@@ -68,7 +68,15 @@
     "Math/הסתברות/התפלגויות נפוצות/משפט גבול פואסון.md": "rtl",
     "Math/הסתברות/התפלגויות נפוצות/התפלגות בינומית שלילית.md": "rtl",
     "computer science/CLRS/algorithms/graph algorithms/shortest paths/שיטת העדכון והאלגוריתם הכללי של SSSP.md": "rtl",
-    "computer science/CLRS/algorithms/graph algorithms/shortest paths/וידוא פונקציית מרחק.md": "rtl"
+    "computer science/CLRS/algorithms/graph algorithms/shortest paths/וידוא פונקציית מרחק.md": "rtl",
+    "University/מבנה מחשבים/temp/סיכון נתונים (Data Hazard).md": "rtl",
+    "University/מבנה מחשבים/temp/SRAM (Static RAM).md": "rtl",
+    "University/מבנה מחשבים/temp/השהיית צנרת (Stall).md": "rtl",
+    "University/מבנה מחשבים/temp/קפיצה מושהית (Delayed Branch).md": "rtl",
+    "University/מבנה מחשבים/temp/BTB (Branch Target Buffer).md": "rtl",
+    "University/מבנה מחשבים/temp/חיזוי קפיצות דינמי.md": "rtl",
+    "University/מבנה מחשבים/temp/יחידת בקרה רב-מחזורית.md": "rtl",
+    "University/מבנה מחשבים/home work/ex 6.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,
