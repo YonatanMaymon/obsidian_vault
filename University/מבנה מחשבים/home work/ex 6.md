@@ -93,3 +93,102 @@ ___
 
 עבור כל פקודה B איטי או שווה במהירותו יותר ולכן עבור כל תוכנה ובפרט עבור prog1 ו prog2 מעבד A הוא לכל הפחות באותה המהירות
 ___
+## 7
+### א
+אנו כבר משתמשים במימוש של addi עבור lw וsw כאשר אנו מוסיפים את הoffset, אם כן אין צורך בשינוי ממשי מסלול הנתונים או הALU.
+עבור opcode= 001000 ב control יהיה 
+$$
+\begin{align}
+RegDst &= 0 \\
+ALUSrc &= 1 \\
+MemToReg &= 0 \\
+RegWrite&= 1 \\
+MemRead&= MemWrite= 0 \\
+Branch&= Jump= 0 \\
+ALUOp&= 00 
+\end{align}
+$$
+ונקבל addi כדרוש
+### ב
+נממש באותו הצורה שראינו בשיעור, נוציא את ה26 ביטים של הimd עם שיפט של 2 שמאלה ונשלים את ה4 ביטים החסרים מpc, נשים את זה בpc כאשר יש אות בקרה מתאים מcontrol ששמו jump
+עבור pc= 000010 הcontroll line היחידי שאינו 0 יהיה jump כאשר הוא 0 עבור שאר הפקודות
+### ג
+נוסיף עוד selctor לmux של jump מALU control המעביר 1 רק עבור פקודת R type שה funct =001000
+נחבר לMux של jump עוד חיבור נוסף ישירות מ ReadData1 ל 2
+בcontrol צריך ALUOp = 10 כי הפקודה Rtype, בנוסף היות והפקודה Rtype היא כותבת לרגיסטר, זה כמובן דבר לא טוב.
+נפתור זאת בכך שנוסיף שער and עם כניסה not מALU control המחובר ליציאה של jr
+כלומר RegWrite מתבטל אם מבוצע jr
+ה opcode= 000000 היות וjr הוא R type, וה funct =001000 כאשר מה הALU עושה זה dontcare.
+### ד
+נהפוך את אות הבקרה של branch ךשני ביטים הראשון הוא הbeq הרגיל הביט השני מחובר לשער and ליד הand של הbeq עם not המחובר ליציאה של zero מהALU. לבסוף לפני הכניסה לmux נחבר אותם בor
+בcontrol 
+$$
+\begin{align}
+ALUOp &= 01 \\
+branch &= 10 \\
+RegWrite &= 0  \\
+MemWrite &= 0
+\end{align}
+$$
+ה opcode = 000101
+### ה
+sll היא פקודת R-type, אז opcode = 000000 וגם funct = 000000. הערך שמזיזים נלקח מ-rt לא מ-rs, וכמות ההזזה נלקחת מה-shamt, כלומר ביטים 10-6 של הפקודה. rs לא בשימוש.
+
+ב-ALU control הוספתי יציאה חדשה SLL, שמוציאה 1 רק כשה
+ALUOp = 10 (כלומר R-type) וה-funct = 000000.
+
+הוספתי shifter של 32 ביט (הזזה שמאלה). לכניסת הערך שלו חיברנו את ReadData2 (שזה rt), ולכניסת כמות ההזזה חיברנו את ביטים 10-6 של הפקודה דרך splitter.
+
+לפני ה-mux של MemToReg הוספנו mux נוסף שבוחר בין התוצאה של ה-ALU לבין היציאה של ה-shifter, וה-select שלו הוא SLL. ככה כשמבוצע sll נכתבת לרגיסטר התוצאה של ה-shifter במקום של ה-ALU.
+
+ב-control לא צריך לשנות כלום, כי sll היא R-type והוא כבר מוציא את מה שצריך:
+
+$$  
+\begin{align}  
+RegDst &= 1 \\  
+RegWrite &= 1 \\  
+ALUOp &= 10  
+\end{align}  
+$$
+
+מה שה-ALU עושה בפקודה הזאת זה dontcare, כי ה-mux בוחר את ה shifter.
+###  ו
+ori היא פקודת I-type עם opcode = 001101, ופירושה rt = rs | imm, כשה-imm מורחב ב-zero extension ולא ב-sign extension.
+
+ב-control הוספנו שער and שמזהה את ה-opcode = 001101, וחיברנו אותו ל-or של ALUSrc ול-or של RegWrite (כמו ב-addi). בנוסף הוספנו יציאה חדשה ORI.
+
+כדי שה-ALU יעשה or, נתנו ל-ori את ALUOp = 11, כי זה הערך היחיד שהיה פנוי. ב-control חיברנו את ori ב-or לשני הביטים של ALUOp, וב-ALU control חיברנו לכניסה של ה-mux שנבחרת כש-ALUOp = 11 קבוע 0001, שזה הקוד של or ב-ALU.
+
+ב-main הוספנו bit extender שעושה zero extension ל-16 הביטים התחתונים של הפקודה, ו-mux שבוחר בין ה-sign extend הרגיל לבין ה-zero extend, וה-select שלו הוא ORI. היציאה של ה-mux נכנסת ל-mux של ALUSrc. את ה-sign extend שהולך ל-branch לא שינינו, כי branch צריך sign extension.
+
+$$  
+\begin{align}  
+RegDst &= 0 \\  
+ALUSrc &= 1 \\  
+RegWrite &= 1 \\  
+ALUOp &= 11 \\  
+ORI &= 1  
+\end{align}  
+$$
+### ז
+בחרתי לקודד את jnezr כפקודת R-type, כלומר opcode = 000000, עם funct = 001110 (funct פנוי). rs זה הרגיסטר עם הכתובת לקפיצה, rt זה הרגיסטר שבודקים אם הוא 0 , ו-rd = 0, shamt = 0.
+
+ב-ALU control הוספנו יציאה חדשה JNEZR, שמוציאה 1 רק כשה-ALUOp = 10 וה-funct = 001110 (כמו שעשינו ל-jr).
+
+ב-main הוספנו comparator שמשווה את ReadData2 (שזה rt) ל-0. את היציאה של ה = הכנסנו עם not לשער and יחד עם JNEZR, ככה שהוא מוציא 1 רק כשהפקודה היא jnezr וגם rt != 0.
+
+את היציאה של ה-and חיברנו ב-or עם JR, וזה מה שנכנס לביט של ה select של ה mux של ה PC שבוחר את ReadData1 (הכניסה שהוספנו ב-jr). ככה אם התנאי מתקיים PC = rs, ואם לא, ה-PC ממשיך ל-PC+4 כרגיל, כי Branch = 00 ו Jump = 0.
+
+בגלל שזו R-type, ה-control מוציא RegWrite = 1, אז כמו ב-jr צריך לבטל את זה. שינינו את מה שנכנס ל-not בשער ה-and של RegWrite ל-JR or JNEZR, ככה ש-RegWrite מתבטל גם ב-jr וגם ב-jnezr (גם כשלא קופצים).
+
+מה שה-ALU עושה בפקודה הזאת זה dontcare.
+
+$$  
+\begin{align}  
+opcode &= 000000 \\  
+funct &= 001110 \\  
+RegWrite &= 0 \\  
+JNEZR &= 1  
+\end{align}  
+$$
+

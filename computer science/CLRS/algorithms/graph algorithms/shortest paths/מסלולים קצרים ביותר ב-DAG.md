@@ -7,10 +7,10 @@
 
 ### האלגוריתם
 ```
-procedure DAG-SSSP(G, w, s)                     // Total: O(|V|+|E|)
- 1    Sort V in topological order               // O(|V|+|E|)
- 2    Init-Single-Source(G, s)                  // O(|V|)
- 3    for u ∈ V in order:                       // O(|V|+|E|)
+procedure DAG-SSSP(G, w, s)           // Total: O(|V|+|E|)
+ 1    Sort V in topological order     // O(|V|+|E|)
+ 2    Init-Single-Source(G, s)        // O(|V|)
+ 3    for u ∈ V in order:             // O(|V|+|E|)
  4        for v ∈ Adj[u]:
  5            Relax(u, v, w)
 end procedure
