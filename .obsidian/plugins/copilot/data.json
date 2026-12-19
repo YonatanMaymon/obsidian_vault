@@ -506,39 +506,6 @@
       },
       "configuredModelId": "57427130-c856-49b8-9259-63d7b9b56835",
       "configuredAt": 1797330268164
-    },
-    {
-      "providerId": "836c2f16-8bfc-453d-a3b6-a950d03ec6f2",
-      "info": {
-        "id": "claude-sonnet-4-6",
-        "displayName": "Sonnet 4.6",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1000000,
-          "output": 128000
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-02-17",
-        "cost": {
-          "input": 3,
-          "output": 15,
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75
-        },
-        "description": "Efficient for routine tasks"
-      },
-      "configuredModelId": "f3aa0a7c-7e11-4647-850b-b8f5c787d8ca",
-      "configuredAt": 1797330268164
     }
   ],
   "backends": {
