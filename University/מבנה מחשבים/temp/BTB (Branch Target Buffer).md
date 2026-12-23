@@ -3,7 +3,7 @@
 ### מבנה
 ![[BTB structure.excalidraw]]
 
-- מאורגנת בדיוק כמו cache: כל שורה מחזיקה **Branch PC**, **Target PC** ו‑**Prediction** (T/NT).
+- מאורגנת בדיוק כמו [[זיכרון מטמון (Cache)|cache]]: כל שורה מחזיקה **Branch PC**, **Target PC** ו‑**Prediction** (T/NT).
 - PC מושווה לשדה Branch PC של השורות. אם יש התאמה (isHit), יוצאים היעד והחיזוי של השורה.
 - **חיזוי:** הכניסה היא branch PC, והיציאות הן direction ו‑target חזויים.
 - **עדכון:** הכניסות הן branch PC, וה‑direction וה‑target בפועל.

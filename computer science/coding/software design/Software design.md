@@ -4,3 +4,6 @@ software design is deciding how to split a program into modules and what each mo
 - [[חוזים (Design by Contract)]]
 - [[עקרון ההחלפה וחוזים בירושה]]
 - [[תבנית Factory]]
+- [[תבנית Memento]]
+- [[תבנית Bridge]]
+- [[תבנית Strategy]]

@@ -77,7 +77,12 @@
     "University/מבנה מחשבים/temp/חיזוי קפיצות דינמי.md": "rtl",
     "University/מבנה מחשבים/temp/יחידת בקרה רב-מחזורית.md": "rtl",
     "University/מבנה מחשבים/home work/ex 6.md": "rtl",
-    "University/algorithms/homework/hw 4.md": "rtl"
+    "University/algorithms/homework/hw 4.md": "rtl",
+    "computer science/coding/java/try-with-resources.md": "rtl",
+    "computer science/coding/java/סריאליזציה (Serialization).md": "rtl",
+    "University/מבנה מחשבים/temp/סוגי החטאות במטמון.md": "rtl",
+    "University/מבנה מחשבים/temp/Write-Through ו-Write-Back.md": "rtl",
+    "University/מבנה מחשבים/temp/Write Allocate ו-Write No-Allocate.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,

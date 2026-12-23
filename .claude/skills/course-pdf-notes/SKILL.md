@@ -9,7 +9,7 @@ The user is a university student who keeps course notes in this vault (so far: a
 
 ## Where things go
 - **Notes:** `University/<course>/temp/`. This is a staging folder; the user later merges it into the main tree. An earlier attempt that wrote straight into the course folder was reverted.
-  - Exception: when the course's notes already live in the main tree (the algorithms hub links notes under `computer science/CLRS/algorithms/...`), put new notes next to the notes on the same topic and add them to that folder's topic hub too. The user said "skip the temp folder, put them at their final place", and repeated it ("once again no need for temp folder"). So for such a course, never plan or mention `temp/`; name each note's final folder in the plan.
+  - Exception: when the course's notes already live in the main tree (the algorithms hub links notes under `computer science/CLRS/algorithms/...`; מבוא להנדסת תוכנה links notes under `computer science/coding/...`), put new notes next to the notes on the same topic and add them to that folder's topic hub too (e.g. `computer science/coding/java/Java.md`). The user said "skip the temp folder, put them at their final place", and repeated it ("once again no need for temp folder"). So for such a course, never plan or mention `temp/`; name each note's final folder in the plan.
 - **Hub:** `University/<course>/שיעורים.md` (template below). If the course folder doesn't exist, create it with a Hebrew name, as in `University/מבנה מחשבים`.
 - **Drawings:** `Assets/Excalidraw/<English name>.excalidraw.md`.
 - **Scratch files** (page renders, drawing specs, previews): `%TEMP%\course-notes\<course>\`, never inside the vault.

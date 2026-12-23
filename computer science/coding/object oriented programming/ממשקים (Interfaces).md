@@ -34,13 +34,19 @@ p.translate(1.0, 1.0);    // OK: translate() is in IPoint
 - אפשר לקרוא רק למתודות של הטיפוס המוצהר (IPoint). איזה מימוש רץ נקבע בזמן ריצה.
 - מחלקה ← ממשק: אוטומטי (upcast). ממשק ← מחלקה: רק עם [[המרת טיפוסים (Casting)|cast]].
 - אי אפשר ליצור מופע של ממשק: `new IPoint()` לא חוקי.
-- מחלקה יכולה לממש **כמה** ממשקים, למשל `implements IPoint, Comparable<CartesianPoint>`. מימוש `compareTo` של Comparable מאפשר ל‑`Arrays.sort` למיין את האובייקטים.
+- מחלקה יכולה לממש **כמה** ממשקים, למשל `implements IPoint, Comparable<CartesianPoint>`. מימוש `compareTo` של [[Comparable ו-Comparator|Comparable]] מאפשר ל‑`Arrays.sort` למיין את האובייקטים.
+
+### ממשק סימון
+**ממשק סימון** (marker interface) הוא ממשק בלי מתודות, שרק מסמן את המחלקות שמממשות אותו. למשל `Serializable` מודיע ל‑JVM שמותר לעשות למחלקה [[סריאליזציה (Serialization)|סריאליזציה]].
+
+### ממשק פונקציונלי
+ממשק עם מתודה מופשטת אחת בדיוק הוא [[ממשק פונקציונלי (Functional Interface)|ממשק פונקציונלי]], ואפשר לממש אותו עם [[ביטוי Lambda|lambda]].
 
 ### ירושה בין ממשקים
 - ממשק יכול לרשת (extends) מממשק אחר, ובניגוד למחלקות, **מכמה** ממשקים.
 - מחלקה שמממשת ממשק חייבת לממש את כל המתודות שלו ושל כל אבותיו.
 
-**Collection Interfaces (חלקי):**
+**Collection Interfaces (חלקי)**, מתוך [[Java Collections Framework]]:
 
 ![[Collection interfaces.excalidraw]]
 

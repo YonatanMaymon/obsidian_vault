@@ -50,7 +50,7 @@ public class ColoredRectangle extends Rectangle {
 השורש של כל היררכיית מחלקות הוא **Object**: בלי extends, הקומפיילר מוסיף `extends java.lang.Object`. מתודות מרכזיות:
 - `toString()`: ייצוג כמחרוזת (כדאי לדרוס).
 - `equals(Object o)`: ברירת המחדל משווה הפניות (==).
-- `hashCode()`: ערך hash לאוספים. תמיד דורסים equals ו‑hashCode **יחד**.
+- `hashCode()`: ערך hash לאוספים (ראו [[hashCode]]). תמיד דורסים equals ו‑hashCode **יחד**.
 - `clone()`: עותק (דורש `implements Cloneable`). צריך להחליט בין עותק רדוד (מעתיק הפניות) לעמוק (משכפל גם את תתי‑האובייקטים).
 - `getClass()`: המחלקה בזמן ריצה.
 
