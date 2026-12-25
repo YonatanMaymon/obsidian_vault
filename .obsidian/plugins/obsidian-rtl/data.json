@@ -82,7 +82,9 @@
     "computer science/coding/java/סריאליזציה (Serialization).md": "rtl",
     "University/מבנה מחשבים/temp/סוגי החטאות במטמון.md": "rtl",
     "University/מבנה מחשבים/temp/Write-Through ו-Write-Back.md": "rtl",
-    "University/מבנה מחשבים/temp/Write Allocate ו-Write No-Allocate.md": "rtl"
+    "University/מבנה מחשבים/temp/Write Allocate ו-Write No-Allocate.md": "rtl",
+    "University/מבנה מחשבים/temp/עקיפה (Forwarding).md": "rtl",
+    "University/מבנה מחשבים/home work/ex 7.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,

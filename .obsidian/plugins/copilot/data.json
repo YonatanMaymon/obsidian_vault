@@ -31,6 +31,9 @@
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
   "autoAttachActiveNote": true,
+  "noteSelectionToolbar": true,
+  "enableTabManagement": false,
+  "chatTabsOnboardingSeen": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -86,10 +89,6 @@
   ],
   "reasoningEffort": "low",
   "verbosity": "medium",
-  "memoryFolderName": "copilot/memory",
-  "enableRecentConversations": true,
-  "maxRecentConversations": 30,
-  "enableSavedMemory": true,
   "quickCommandIncludeNoteContext": true,
   "autoAcceptEdits": false,
   "diffViewMode": "split",
@@ -102,6 +101,10 @@
     "activeBackend": "claude",
     "backends": {
       "claude": {
+        "defaultModel": {
+          "baseModelId": "opus",
+          "effort": "high"
+        },
         "defaultMode": "auto"
       }
     },
@@ -175,7 +178,8 @@
       "info": {
         "id": "opus",
         "displayName": "Opus 5.5",
-        "description": "For complex work and everyday tasks"
+        "description": "Best for everyday, complex tasks",
+        "resolvedModelId": "claude-opus-5-5"
       },
       "configuredModelId": "dd7fcc0c-3ea3-48ce-bf05-799116130c3b",
       "configuredAt": 1793613048495
@@ -185,7 +189,8 @@
       "info": {
         "id": "sonnet",
         "displayName": "Sonnet 5.5",
-        "description": "Most efficient for simpler tasks"
+        "description": "Efficient for routine tasks",
+        "resolvedModelId": "claude-sonnet-5-5"
       },
       "configuredModelId": "e8d186af-3985-4ef3-b9b3-075f2780fe0b",
       "configuredAt": 1793613048496
@@ -195,7 +200,8 @@
       "info": {
         "id": "haiku",
         "displayName": "Haiku 4.5",
-        "description": "Fastest for quick answers"
+        "description": "Fastest for quick answers",
+        "resolvedModelId": "claude-haiku-4-5-20251001"
       },
       "configuredModelId": "7e1d8fba-f3c8-467d-9fe7-405cc7fc7fb1",
       "configuredAt": 1793613048496
@@ -304,7 +310,8 @@
       "info": {
         "id": "fable",
         "displayName": "Fable 5.1",
-        "description": "Most capable for your hardest and longest-running tasks"
+        "description": "Most capable for your hardest and longest-running tasks",
+        "resolvedModelId": "claude-fable-5-1"
       },
       "configuredModelId": "c745f0b5-1006-4b50-8493-1549b67c716c",
       "configuredAt": 1797330268160
@@ -337,7 +344,8 @@
           "cacheRead": 0.2,
           "cacheWrite": 2.5
         },
-        "description": "Efficient for routine tasks"
+        "description": "Efficient for routine tasks",
+        "resolvedModelId": "claude-sonnet-5"
       },
       "configuredModelId": "bae1f669-ba74-404c-9e36-5872411b8077",
       "configuredAt": 1797330268161
@@ -370,7 +378,8 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "Best for everyday, complex tasks",
+        "resolvedModelId": "claude-opus-5"
       },
       "configuredModelId": "68056f93-99b2-4a68-ac97-ea6d1f0d27b0",
       "configuredAt": 1797330268161
@@ -403,7 +412,8 @@
           "cacheRead": 1,
           "cacheWrite": 12.5
         },
-        "description": "Most capable for your hardest and longest-running tasks"
+        "description": "Most capable for your hardest and longest-running tasks",
+        "resolvedModelId": "claude-fable-5"
       },
       "configuredModelId": "f9819f3e-c70c-4648-8b28-bae98d024c35",
       "configuredAt": 1797330268163
@@ -436,7 +446,8 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "Best for everyday, complex tasks",
+        "resolvedModelId": "claude-opus-4-8"
       },
       "configuredModelId": "cc28f16b-58c1-4fd3-9e8f-fb6374e03451",
       "configuredAt": 1797330268163
@@ -469,7 +480,8 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "Best for everyday, complex tasks",
+        "resolvedModelId": "claude-opus-4-7"
       },
       "configuredModelId": "e27b1ecd-79fb-471c-a550-06f39fed1e0e",
       "configuredAt": 1797330268164
@@ -502,7 +514,8 @@
           "cacheRead": 0.5,
           "cacheWrite": 6.25
         },
-        "description": "Best for everyday, complex tasks"
+        "description": "Best for everyday, complex tasks",
+        "resolvedModelId": "claude-opus-4-6"
       },
       "configuredModelId": "57427130-c856-49b8-9259-63d7b9b56835",
       "configuredAt": 1797330268164
@@ -678,7 +691,10 @@
       "deepseek-v4.1-flash"
     ]
   },
+  "copilotPlusModelChoices": {},
+  "connectors": [],
+  "customConnectors": [],
   "miyoConnectionMode": "local",
   "_keychainVaultId": "cf5248df",
-  "settingsVersion": 16
+  "settingsVersion": 17
 }
