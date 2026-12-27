@@ -198,7 +198,7 @@
     {
       "providerId": "836c2f16-8bfc-453d-a3b6-a950d03ec6f2",
       "info": {
-        "id": "haiku",
+        "id": "claude-haiku-4-5-20251001",
         "displayName": "Haiku 4.5",
         "description": "Fastest for quick answers",
         "resolvedModelId": "claude-haiku-4-5-20251001"
@@ -308,7 +308,7 @@
     {
       "providerId": "836c2f16-8bfc-453d-a3b6-a950d03ec6f2",
       "info": {
-        "id": "fable",
+        "id": "claude-fable-5-1",
         "displayName": "Fable 5.1",
         "description": "Most capable for your hardest and longest-running tasks",
         "resolvedModelId": "claude-fable-5-1"
@@ -519,6 +519,28 @@
       },
       "configuredModelId": "57427130-c856-49b8-9259-63d7b9b56835",
       "configuredAt": 1797330268164
+    },
+    {
+      "providerId": "836c2f16-8bfc-453d-a3b6-a950d03ec6f2",
+      "info": {
+        "id": "fable",
+        "displayName": "Fable 5.2",
+        "description": "For your toughest challenges",
+        "resolvedModelId": "claude-fable-5-2"
+      },
+      "configuredModelId": "78c0829e-9b74-4eb9-9199-3e0d7daf6cd4",
+      "configuredAt": 1798195637756
+    },
+    {
+      "providerId": "836c2f16-8bfc-453d-a3b6-a950d03ec6f2",
+      "info": {
+        "id": "haiku",
+        "displayName": "Haiku 5.5",
+        "description": "Fastest for quick answers",
+        "resolvedModelId": "claude-haiku-5-5"
+      },
+      "configuredModelId": "96a4a961-c673-437a-98a8-00e87f602119",
+      "configuredAt": 1798195637756
     }
   ],
   "backends": {
