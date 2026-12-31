@@ -97,3 +97,13 @@ $$t_{\text{cycle}}\ge t_{\text{fetch}}+t_{\text{decode}}+t_{\text{execute}}+t_{\
 - המחזור חייב להתאים לנתיב הארוך ביותר (lw), ולכן בשאר הפקודות הזמן מתבזבז: תמיד משלמים על ה‑worst case.
 - מחזור באורך משתנה (לפי הפקודה) אינו מעשי: הפקודה ידועה רק אחרי ה‑fetch, וקשה מאוד לשנות את השעון באמצע מחזור.
 - הפתרונות: [[מימוש רב-מחזורי של MIPS]] ו‑[[צנרת MIPS]].
+
+### חריגות
+כדי לתמוך ב[[טיפול בחריגות (Exception Handling)|חריגות]] מוסיפים למסלול הנתונים:
+- יחידת **Exception Control**, שמקבלת אותות חריגה:
+	- **InvalidOpcode** מיחידת הבקרה.
+	- **Overflow/Div0** מה‑ALU.
+	- **InvalidAddress** מזיכרון הנתונים.
+- היא מפיקה את **IsException**, ואת **CauseCode** שנכתב לרגיסטר **Cause**.
+- רגיסטר **EPC**, שנטען כשיש חריגה ([[רגיסטרי EPC ו-Cause]]).
+- **Vector:** כתובת ה‑handler לפי CauseCode, שנכנסת ל‑MUX נוסף לפני PC. כשיש חריגה (IsException) ה‑MUX בוחר בה, ו‑IsException משפיע גם על RegWrite.

@@ -50,7 +50,7 @@ add a, b, c      # operation: add, destination: a, source 1: b, source 2: c
 - MIPS כולל רגיסטרים נוספים מלבד 32 ה-GPR.
 - החשוב ביותר: **[[מונה התוכנית (PC)|PC]]** (program counter), ששומר את הכתובת של הפקודה הנוכחית.
 - פחות חשובים לנו:
-	- EPC ורגיסטרים קשורים לטיפול ב-exceptions.
+	- [[רגיסטרי EPC ו-Cause|EPC]] ורגיסטרים קשורים ל[[טיפול בחריגות (Exception Handling)|טיפול ב‑exceptions]].
 	- HI, LO לכפל ולחילוק של שלמים.
 	- \$f0–\$f15 לחישובי floating point.
 

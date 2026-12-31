@@ -60,7 +60,11 @@
         max-width: 100%;
     }
 
-    mjx-container[display="true"] > mjx-math * {
+    /* Only the direct children: everything deeper inherits it. Don't use
+       "mjx-math *" here. MathJax builds the middle of tall brackets as lines
+       of text inside mjx-ext (white-space: pre), and forcing nowrap on it
+       joins those lines, which leaves a gap in the bracket. */
+    mjx-container[display="true"] > mjx-math > * {
         white-space: nowrap !important;
     }
 

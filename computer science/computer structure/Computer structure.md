@@ -6,3 +6,4 @@ computer structure is the study of how a computer is built, from transistors up 
 - [[Boolean logic]]
 - [[מעגלים צירופיים]]
 - [[מעגלים סדרתיים]]
+- [[Cache]]

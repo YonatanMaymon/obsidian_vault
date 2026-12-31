@@ -12,6 +12,8 @@
 
 ![[MIPS memory map.excalidraw]]
 
+- המבנה הכללי של הזיכרון של תהליך: [[תהליך (Process)#מבנה הזיכרון של תהליך]].
+
 ### Von-Neumann מול Harvard
 ##### Von-Neumann
 - מפת זיכרון אחת לתוכנית ולנתונים:

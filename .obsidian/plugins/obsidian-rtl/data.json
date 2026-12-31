@@ -86,7 +86,13 @@
     "University/מבנה מחשבים/temp/עקיפה (Forwarding).md": "rtl",
     "University/מבנה מחשבים/home work/ex 7.md": "rtl",
     "Math/הסתברות/תוחלת/נוסחת הזנב.md": "rtl",
-    "Math/הסתברות/חסמים/אי-שוויון צ'בישב.md": "rtl"
+    "Math/הסתברות/חסמים/אי-שוויון צ'בישב.md": "rtl",
+    "computer science/CLRS/algorithms/linear programming/אלגוריתם סימפלקס.md": "rtl",
+    "University/מבנה מחשבים/temp/זמן גישה ממוצע לזיכרון (AMAT).md": "rtl",
+    "computer science/computer structure/cache/מטמון במיפוי ישיר (Direct Mapped Cache).md": "rtl",
+    "computer science/computer structure/cache/חלוקת הכתובת במטמון (Tag, Set, Offset).md": "rtl",
+    "University/מבנה מחשבים/temp/שורת מטמון (Cache Line).md": "rtl",
+    "University/מבנה מחשבים/home work/ex 8.md": "rtl"
   },
   "defaultDirection": "auto",
   "rememberPerFile": true,
